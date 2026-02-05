@@ -1,0 +1,23 @@
+{
+  "dependencies": {
+    "apis1": {
+      "resourceId": "/subscriptions/[parameters('subscriptionId')]/resourceGroups/[parameters('resourceGroupName')]/providers/Microsoft.ApiManagement/service/BookLibraryCleanArchitectureServerapi/apis/BookLibraryCleanArchitectureServer",
+      "type": "apis.azure"
+    },
+    "mssql1": {
+      "serviceConnectorResourceId": "/subscriptions/[parameters('subscriptionId')]/resourceGroups/[parameters('serviceConnectorResourceGroupName')]/providers/Microsoft.Web/sites/BooksCleanArchitectDotNet/providers/Microsoft.ServiceLinker/linkers/ConnectionStringsLibraryConnection_93D6AC3F65",
+      "secretStore": "AzureAppSettings",
+      "resourceId": "/subscriptions/[parameters('subscriptionId')]/resourceGroups/[parameters('resourceGroupName')]/providers/Microsoft.Sql/servers/azuresqlexpress012/databases/BookLibraryCleanDB",
+      "type": "mssql.azure",
+      "connectionId": "ConnectionStrings:LibraryConnection"
+    },
+    "redis1": {
+      "serviceConnectorResourceId": "/subscriptions/[parameters('subscriptionId')]/resourceGroups/[parameters('serviceConnectorResourceGroupName')]/providers/Microsoft.Web/sites/BooksCleanArchitectDotNet/providers/Microsoft.ServiceLinker/linkers/CacheConnection_DCB4EA955C",
+      "secretStore": "AzureAppSettings",
+      "resourceId": "/subscriptions/[parameters('subscriptionId')]/resourceGroups/[parameters('resourceGroupName')]/providers/Microsoft.Cache/Redis/RedisSystemCache",
+      "type": "redis.azure",
+      "connectionId": "CacheConnection",
+      "dynamicId": null
+    }
+  }
+}

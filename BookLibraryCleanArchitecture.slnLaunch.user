@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "BookLibraryCleanArchitecture.Server\\BookLibraryCleanArchitecture.Server.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "booklibrarycleanarchitecture.client\\booklibrarycleanarchitecture.client.esproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

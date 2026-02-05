@@ -1,0 +1,67 @@
+pool:
+  vmImage: 'windows-latest'
+
+variables:
+  projectDir: 'booklibrarycleanarchitecture.client'
+  distOut: '$(Build.ArtifactStagingDirectory)\site'
+  zipPath: '$(Build.ArtifactStagingDirectory)\angular-app.zip'  
+
+steps:
+- task: NodeTool@0
+  displayName: 'Use Node 20.x'
+  inputs:
+    versionSpec: '20.x'
+
+- task: PowerShell@2
+  displayName: 'Install deps'
+  inputs:
+    pwsh: true
+    workingDirectory: '$(projectDir)'
+    targetType: 'inline'
+    script: |
+      if (Test-Path package-lock.json) { npm ci } else { npm install }
+
+# Create the staging dir, then build INTO it
+- task: PowerShell@2
+  displayName: 'Build Angular → $(distOut)'
+  inputs:
+    pwsh: true
+    workingDirectory: '$(projectDir)'
+    targetType: 'inline'
+    script: |
+      New-Item -ItemType Directory -Force -Path "$(distOut)" | Out-Null
+      # If you have multiple projects, specify the project name after 'build "<proj>"'
+      npx ng build --configuration production --output-path "$(distOut)" --verbose
+
+- task: PowerShell@2
+  displayName: 'Verify built files'
+  inputs:
+    pwsh: true
+    targetType: 'inline'
+    script: |
+      if (-not (Test-Path "$(distOut)")) { throw "Missing: $(distOut)" }
+      $files = Get-ChildItem -Recurse "$(distOut)"
+      if (-not $files) { throw "Empty: $(distOut). Check ng build logs." }
+      Write-Host "OK: $($files.Count) files in $(distOut)"
+      $files | Select-Object -First 20 FullName
+
+- task: ArchiveFiles@2
+  displayName: 'Archive built site'
+  inputs:
+    rootFolderOrFile: '$(distOut)\browser'
+    includeRootFolder: false
+    archiveType: 'zip'
+    archiveFile: '$(zipPath)'
+    replaceExistingArchive: true
+
+- powershell: |
+    Expand-Archive -Path "$(Build.ArtifactStagingDirectory)\angular-app.zip" -DestinationPath "$(Build.ArtifactStagingDirectory)\_inspect" -Force
+    Get-ChildItem -Recurse "$(Build.ArtifactStagingDirectory)\_inspect" | Select-Object FullName
+  displayName: 'Inspect ZIP contents (build)'
+  
+- task: PublishBuildArtifacts@1
+  displayName: 'Publish Angular artifact'
+  inputs:
+    PathtoPublish: '$(Build.ArtifactStagingDirectory)'
+    ArtifactName: 'angular-app'
+    publishLocation: 'Container'

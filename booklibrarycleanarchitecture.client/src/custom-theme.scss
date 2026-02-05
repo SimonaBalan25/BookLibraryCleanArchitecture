@@ -1,0 +1,19 @@
+@use '@angular/material' as mat;
+@use "./_theme-colors.scss" as palettes;
+
+/* Step 1: Include core styles */
+//@include mat.core();
+
+html{
+@include mat.theme(
+  (
+    color: (
+      theme-type: light,
+      primary: palettes.$primary-palette,
+      tertiary: mat.$red-palette,
+    ),
+    typography: Roboto,
+    density: 0
+  )
+);
+}

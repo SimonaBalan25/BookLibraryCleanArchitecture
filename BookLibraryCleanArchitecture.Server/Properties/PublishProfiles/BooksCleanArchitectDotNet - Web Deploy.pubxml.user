@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file is used by the publish/package process of your Web project. You can customize the behavior of this process
+by editing this MSBuild file. In order to learn more about this please visit https://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project>
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <History>False|2025-07-06T22:46:38.6926415Z||;False|2025-07-07T01:33:15.5241362+03:00||;False|2025-07-07T01:31:48.0911620+03:00||;False|2025-07-07T01:26:53.0865965+03:00||;False|2025-07-07T01:07:29.8114640+03:00||;False|2025-07-07T01:06:52.6517391+03:00||;False|2025-07-07T01:04:49.1230082+03:00||;False|2025-07-07T00:59:33.6435608+03:00||;False|2025-07-07T00:57:19.7745415+03:00||;False|2025-07-07T00:56:39.3867694+03:00||;False|2025-07-07T00:55:06.1617638+03:00||;False|2025-07-07T00:54:26.3950166+03:00||;False|2025-07-07T00:53:39.9150998+03:00||;True|2025-07-02T00:55:22.4647898+03:00||;True|2025-07-02T00:43:16.6727042+03:00||;False|2025-07-02T00:42:44.4457742+03:00||;True|2025-07-02T00:33:01.9485807+03:00||;True|2025-06-27T17:39:58.4091656+03:00||;True|2025-06-27T17:25:44.8576531+03:00||;True|2025-06-27T01:27:20.0234223+03:00||;True|2025-06-27T00:44:59.2988171+03:00||;True|2025-06-26T23:27:14.2947890+03:00||;True|2025-06-26T22:13:29.2990067+03:00||;False|2025-06-26T22:12:31.9864755+03:00||;True|2025-06-26T00:22:42.8950437+03:00||;False|2025-06-26T00:18:16.7100053+03:00||;True|2025-06-26T00:01:43.3865719+03:00||;True|2025-06-25T23:55:47.1612677+03:00||;False|2025-06-25T23:53:56.5656291+03:00||;True|2025-06-25T02:34:48.3764926+03:00||;False|2025-06-25T02:33:19.6276102+03:00||;False|2025-06-25T02:32:37.1260445+03:00||;False|2025-06-25T02:27:29.6772732+03:00||;True|2025-06-25T02:18:47.6720946+03:00||;True|2025-06-24T12:42:34.4569599+03:00||;False|2025-06-24T12:41:49.7317850+03:00||;True|2025-06-24T11:54:48.9641717+03:00||;False|2025-06-24T11:52:07.3604325+03:00||;False|2025-06-24T11:49:20.1555709+03:00||;True|2025-06-23T01:09:26.4245672+03:00||;False|2025-06-23T01:08:27.7842434+03:00||;</History>
+    <LastFailureDetails />
+    <EncryptedPassword>AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAAmuGxxMg/WEKZmA6C6QV8FwAAAAACAAAAAAADZgAAwAAAABAAAAC0B1J3OfXBhKRKKg0L+OX7AAAAAASAAACgAAAAEAAAAG8LhE/DNGBtS7xp19QRkdMoAAAA+NhOoIY+s1erIEcsAaiTDb7+wlq3dWo1M/yb5tRObHfDTJjdyE+G/RQAAABjDlFXKRavCsKbTIXffb924qlVvg==</EncryptedPassword>
+  </PropertyGroup>
+  <ItemGroup>
+    <DestinationConnectionStrings Include="LibraryConnection">
+      <Value>Server=tcp:azuresqlexpress012.database.windows.net%3bAuthentication=Active Directory Default%3bDatabase=BookLibraryCleanDB%3b</Value>
+    </DestinationConnectionStrings>
+  </ItemGroup>
+</Project>

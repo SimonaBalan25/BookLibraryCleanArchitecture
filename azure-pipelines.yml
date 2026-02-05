@@ -1,0 +1,53 @@
+# ASP.NET
+# Build and test ASP.NET projects.
+# Add steps that publish symbols, save build artifacts, deploy, and more:
+# https://docs.microsoft.com/azure/devops/pipelines/apps/aspnet/build-aspnet-4
+
+trigger:
+  - master
+
+pool:
+  vmImage: 'windows-latest'
+
+variables:
+  buildConfiguration: 'Release'
+  outputFolder: '$(Build.ArtifactStagingDirectory)/publish'
+  artifactName: 'server-api'
+  zipName: 'server-api.zip'
+
+steps:
+- task: UseDotNet@2
+  inputs:
+    packageType: 'sdk'
+    version: '8.0.x'
+
+- script: dotnet restore
+  displayName: 'Restore .NET packages'
+
+- script: dotnet build --configuration $(buildConfiguration)
+  displayName: 'Build API'
+
+  # Prefer dotnet test for .NET (VSTest@2 is more for .NET Framework test dlls)
+- script: dotnet test --configuration $(buildConfiguration) --no-build --logger "trx;LogFileName=test-results.trx"
+  displayName: 'Test'
+
+- script: dotnet publish -c $(buildConfiguration) -o $(outputFolder)
+  displayName: 'Publish API'
+
+  # Zip the published output
+- task: ArchiveFiles@2
+  displayName: 'Create ZIP from publish output'
+  inputs:
+    rootFolderOrFile: '$(outputFolder)'
+    includeRootFolder: false
+    archiveType: 'zip'
+    archiveFile: '$(Build.ArtifactStagingDirectory)/$(zipName)'
+    replaceExistingArchive: true
+
+
+- task: PublishBuildArtifacts@1
+  condition: always()
+  inputs:
+    PathtoPublish: '$(outputFolder)'
+    ArtifactName: '$(artifactName)'
+    publishLocation: 'Container'

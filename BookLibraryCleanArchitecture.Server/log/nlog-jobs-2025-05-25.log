@@ -1,0 +1,5 @@
+192.168.1.241|2025/05/25 04:36:50.067|Debug|Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets|Connection id "0HNCR0A47KU8A" received FIN.
+192.168.1.241|2025/05/25 04:36:50.132|Debug|Microsoft.AspNetCore.Server.Kestrel.Http2|Connection id "0HNCR0A47KU8A" is closed. The last processed stream ID was 43.
+192.168.1.241|2025/05/25 04:36:50.132|Debug|Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets|Connection id "0HNCR0A47KU8A" sending FIN because: "The Socket transport's send loop completed gracefully."
+192.168.1.241|2025/05/25 04:36:50.256|Debug|Microsoft.AspNetCore.Server.Kestrel.Http2|The connection queue processing loop for 0HNCR0A47KU8A completed.
+192.168.1.241|2025/05/25 04:36:50.313|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNCR0A47KU8A" stopped.

@@ -1,0 +1,678 @@
+192.168.1.241|2025/05/02 01:03:53.320|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.ModelBinderFactory|Registered model binder providers, in the following order: Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider
+192.168.1.241|2025/05/02 01:03:53.483|Warn|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|The WebRootPath was not found: C:\Git_samples\BookLibraryCleanArchitecture\BookLibraryCleanArchitecture.Server\wwwroot. Static files may be unavailable.
+192.168.1.241|2025/05/02 01:03:53.548|Debug|Microsoft.Extensions.Hosting.Internal.Host|Hosting starting
+192.168.1.241|2025/05/02 01:03:53.666|Info|Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager|User profile is available. Using 'C:\Users\sbalan\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+192.168.1.241|2025/05/02 01:03:53.741|Debug|Microsoft.AspNetCore.DataProtection.Repositories.FileSystemXmlRepository|Reading data from file 'C:\Users\sbalan\AppData\Local\ASP.NET\DataProtection-Keys\key-204817fc-e818-4c16-b1b9-e714d033e5c0.xml'.
+192.168.1.241|2025/05/02 01:03:53.833|Debug|Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager|Found key {204817fc-e818-4c16-b1b9-e714d033e5c0}.
+192.168.1.241|2025/05/02 01:03:53.906|Debug|Microsoft.AspNetCore.DataProtection.KeyManagement.DefaultKeyResolver|Considering key {204817fc-e818-4c16-b1b9-e714d033e5c0} with expiration date 2025-07-08 11:05:47Z as default key.
+192.168.1.241|2025/05/02 01:03:53.999|Debug|Microsoft.AspNetCore.DataProtection.TypeForwardingActivator|Forwarded activator type request from Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+192.168.1.241|2025/05/02 01:03:54.106|Debug|Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor|Decrypting secret element using Windows DPAPI.
+192.168.1.241|2025/05/02 01:03:54.216|Debug|Microsoft.AspNetCore.DataProtection.TypeForwardingActivator|Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+192.168.1.241|2025/05/02 01:03:54.306|Debug|Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.CngCbcAuthenticatedEncryptorFactory|Opening CNG algorithm 'AES' from provider '(null)' with chaining mode CBC.
+192.168.1.241|2025/05/02 01:03:54.387|Debug|Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.CngCbcAuthenticatedEncryptorFactory|Opening CNG algorithm 'SHA256' from provider '(null)' with HMAC.
+192.168.1.241|2025/05/02 01:03:54.475|Debug|Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingProvider|Using key {204817fc-e818-4c16-b1b9-e714d033e5c0} as the default key.
+192.168.1.241|2025/05/02 01:03:54.561|Debug|Microsoft.AspNetCore.DataProtection.Internal.DataProtectionHostedService|Key ring with default key {204817fc-e818-4c16-b1b9-e714d033e5c0} was loaded during application startup.
+192.168.1.241|2025/05/02 01:03:54.833|Debug|Microsoft.AspNetCore.Watch.BrowserRefresh.BlazorWasmHotReloadMiddleware|Middleware loaded
+192.168.1.241|2025/05/02 01:03:54.904|Debug|Microsoft.AspNetCore.Watch.BrowserRefresh.BrowserScriptMiddleware|Middleware loaded. Script /_framework/aspnetcore-browser-refresh.js (16554 B).
+192.168.1.241|2025/05/02 01:03:54.981|Debug|Microsoft.AspNetCore.Watch.BrowserRefresh.BrowserScriptMiddleware|Middleware loaded. Script /_framework/blazor-hotreload.js (799 B).
+192.168.1.241|2025/05/02 01:03:55.115|Warn|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|The WebRootPath was not found: C:\Git_samples\BookLibraryCleanArchitecture\BookLibraryCleanArchitecture.Server\wwwroot. Static files may be unavailable.
+192.168.1.241|2025/05/02 01:03:55.192|Debug|Microsoft.AspNetCore.Watch.BrowserRefresh.BrowserRefreshMiddleware|Middleware loaded: DOTNET_MODIFIABLE_ASSEMBLIES=debug, __ASPNETCORE_BROWSER_TOOLS=true
+192.168.1.241|2025/05/02 01:03:55.359|Info|Microsoft.Hosting.Lifetime|Now listening on: https://localhost:7234
+192.168.1.241|2025/05/02 01:03:55.411|Info|Microsoft.Hosting.Lifetime|Now listening on: http://localhost:5044
+192.168.1.241|2025/05/02 01:03:55.461|Debug|Microsoft.AspNetCore.Hosting.Diagnostics|Loaded hosting startup assembly BookLibraryCleanArchitecture.Server
+192.168.1.241|2025/05/02 01:03:55.515|Debug|Microsoft.AspNetCore.Hosting.Diagnostics|Loaded hosting startup assembly Microsoft.AspNetCore.SpaProxy
+192.168.1.241|2025/05/02 01:03:55.528|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNC8VG8GE0B5" accepted.
+192.168.1.241|2025/05/02 01:03:55.528|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNC8VG8GE0B4" accepted.
+192.168.1.241|2025/05/02 01:03:55.567|Debug|Microsoft.AspNetCore.Hosting.Diagnostics|Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+192.168.1.241|2025/05/02 01:03:55.641|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNC8VG8GE0B5" started.
+192.168.1.241|2025/05/02 01:03:55.738|Debug|Microsoft.AspNetCore.Hosting.Diagnostics|Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+192.168.1.241|2025/05/02 01:03:55.784|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNC8VG8GE0B6" accepted.
+192.168.1.241|2025/05/02 01:03:55.688|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNC8VG8GE0B4" started.
+192.168.1.241|2025/05/02 01:03:55.849|Info|Microsoft.Hosting.Lifetime|Application started. Press Ctrl+C to shut down.
+192.168.1.241|2025/05/02 01:03:55.909|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNC8VG8GE0B6" started.
+192.168.1.241|2025/05/02 01:03:55.917|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNC8VG8GE0B7" accepted.
+192.168.1.241|2025/05/02 01:03:56.021|Info|Microsoft.Hosting.Lifetime|Hosting environment: Development
+192.168.1.241|2025/05/02 01:03:56.117|Debug|Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware|Connection 0HNC8VG8GE0B6 established using the following protocol: Tls12
+192.168.1.241|2025/05/02 01:03:56.145|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNC8VG8GE0B7" started.
+192.168.1.241|2025/05/02 01:03:56.206|Info|Microsoft.Hosting.Lifetime|Content root path: C:\Git_samples\BookLibraryCleanArchitecture\BookLibraryCleanArchitecture.Server
+192.168.1.241|2025/05/02 01:03:56.307|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request starting HTTP/2 GET https://localhost:7234/swagger/index.html - - -
+192.168.1.241|2025/05/02 01:03:56.322|Debug|Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware|Connection 0HNC8VG8GE0B7 established using the following protocol: Tls12
+192.168.1.241|2025/05/02 01:03:56.366|Debug|Microsoft.Extensions.Hosting.Internal.Host|Hosting started
+192.168.1.241|2025/05/02 01:03:56.500|Debug|Microsoft.AspNetCore.HostFiltering.HostFilteringMiddleware|Wildcard detected, all requests with hosts will be allowed.
+192.168.1.241|2025/05/02 01:03:56.618|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|1 candidate(s) found for the request path '/swagger/index.html'
+192.168.1.241|2025/05/02 01:03:56.676|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|Endpoint 'Fallback {*path:nonfile}' with route pattern '{*path:nonfile}' was rejected by constraint 'path':'Microsoft.AspNetCore.Routing.Constraints.NonFileNameRouteConstraint' with value 'swagger/index.html' for the request path '/swagger/index.html'
+192.168.1.241|2025/05/02 01:03:56.724|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|Endpoint 'Fallback {*path:nonfile}' with route pattern '{*path:nonfile}' is not valid for the request path '/swagger/index.html'
+192.168.1.241|2025/05/02 01:03:56.770|Debug|Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware|Request did not match any endpoints
+192.168.1.241|2025/05/02 01:03:56.821|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|The request path /swagger/index.html does not match an existing file
+192.168.1.241|2025/05/02 01:03:56.936|Debug|Microsoft.WebTools.BrowserLink.Net.BrowserLinkMiddleware|Response markup is scheduled to include Browser Link script injection.
+192.168.1.241|2025/05/02 01:03:56.987|Debug|Microsoft.AspNetCore.Watch.BrowserRefresh.BrowserRefreshMiddleware|Response markup is scheduled to include browser refresh script injection.
+192.168.1.241|2025/05/02 01:03:57.039|Debug|Microsoft.WebTools.BrowserLink.Net.BrowserLinkMiddleware|Response markup was updated to include Browser Link script injection.
+192.168.1.241|2025/05/02 01:03:57.068|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request starting HTTP/2 GET https://localhost:7234/_vs/browserLink - - -
+192.168.1.241|2025/05/02 01:03:57.068|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request starting HTTP/2 GET https://localhost:7234/_framework/aspnetcore-browser-refresh.js - - -
+192.168.1.241|2025/05/02 01:03:57.119|Debug|Microsoft.AspNetCore.Watch.BrowserRefresh.BrowserRefreshMiddleware|Response markup was updated to include browser refresh script injection.
+192.168.1.241|2025/05/02 01:03:57.240|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request finished HTTP/2 GET https://localhost:7234/_vs/browserLink - 200 - text/javascript;+charset=UTF-8 182.1594ms
+192.168.1.241|2025/05/02 01:03:57.291|Debug|Microsoft.AspNetCore.Watch.BrowserRefresh.BrowserScriptMiddleware|Script injected: /_framework/aspnetcore-browser-refresh.js
+192.168.1.241|2025/05/02 01:03:57.349|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request finished HTTP/2 GET https://localhost:7234/swagger/index.html - 200 - text/html;charset=utf-8 1046.1844ms
+192.168.1.241|2025/05/02 01:03:57.455|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request finished HTTP/2 GET https://localhost:7234/_framework/aspnetcore-browser-refresh.js - 200 16554 application/javascript;+charset=utf-8 385.8623ms
+192.168.1.241|2025/05/02 01:03:57.490|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request starting HTTP/2 GET https://localhost:7234/swagger/v1/swagger.json - - -
+192.168.1.241|2025/05/02 01:03:57.647|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|1 candidate(s) found for the request path '/swagger/v1/swagger.json'
+192.168.1.241|2025/05/02 01:03:57.715|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|Endpoint 'Fallback {*path:nonfile}' with route pattern '{*path:nonfile}' was rejected by constraint 'path':'Microsoft.AspNetCore.Routing.Constraints.NonFileNameRouteConstraint' with value 'swagger/v1/swagger.json' for the request path '/swagger/v1/swagger.json'
+192.168.1.241|2025/05/02 01:03:57.784|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|Endpoint 'Fallback {*path:nonfile}' with route pattern '{*path:nonfile}' is not valid for the request path '/swagger/v1/swagger.json'
+192.168.1.241|2025/05/02 01:03:57.848|Debug|Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware|Request did not match any endpoints
+192.168.1.241|2025/05/02 01:03:57.916|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|The request path /swagger/v1/swagger.json does not match an existing file
+192.168.1.241|2025/05/02 01:03:58.108|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request finished HTTP/2 GET https://localhost:7234/swagger/v1/swagger.json - 200 - application/json;charset=utf-8 621.7209ms
+192.168.1.241|2025/05/02 01:04:05.813|Debug|Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware|Authentication of the HTTPS connection timed out.
+192.168.1.241|2025/05/02 01:04:05.873|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNC8VG8GE0B5" stopped.
+192.168.1.241|2025/05/02 01:04:05.929|Debug|Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets|Connection id "0HNC8VG8GE0B5" sending FIN because: "The Socket transport's send loop completed gracefully."
+192.168.1.241|2025/05/02 01:04:05.977|Debug|Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware|Authentication of the HTTPS connection timed out.
+192.168.1.241|2025/05/02 01:04:06.037|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNC8VG8GE0B4" stopped.
+192.168.1.241|2025/05/02 01:04:06.095|Debug|Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets|Connection id "0HNC8VG8GE0B4" sending FIN because: "The Socket transport's send loop completed gracefully."
+192.168.1.241|2025/05/02 01:04:07.728|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNC8VG8GE0B8" accepted.
+192.168.1.241|2025/05/02 01:04:07.779|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNC8VG8GE0B8" started.
+192.168.1.241|2025/05/02 01:04:07.843|Debug|Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware|Connection 0HNC8VG8GE0B8 established using the following protocol: Tls12
+192.168.1.241|2025/05/02 01:04:07.911|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request starting HTTP/2 OPTIONS https://localhost:7234/api/accounts/login - - -
+192.168.1.241|2025/05/02 01:04:07.976|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|1 candidate(s) found for the request path '/api/accounts/login'
+192.168.1.241|2025/05/02 01:04:08.055|Debug|Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware|Request matched endpoint '405 HTTP Method Not Supported'
+192.168.1.241|2025/05/02 01:04:08.122|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|Static files was skipped as the request already matched an endpoint.
+192.168.1.241|2025/05/02 01:04:08.186|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|Static files was skipped as the request already matched an endpoint.
+192.168.1.241|2025/05/02 01:04:08.249|Debug|Microsoft.AspNetCore.Cors.Infrastructure.CorsService|The request has an origin header: 'https://localhost:1347'.
+192.168.1.241|2025/05/02 01:04:08.295|Info|Microsoft.AspNetCore.Cors.Infrastructure.CorsService|CORS policy execution successful.
+192.168.1.241|2025/05/02 01:04:08.343|Debug|Microsoft.AspNetCore.Cors.Infrastructure.CorsService|The request is a preflight request.
+192.168.1.241|2025/05/02 01:04:08.399|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request finished HTTP/2 OPTIONS https://localhost:7234/api/accounts/login - 204 - - 486.0398ms
+192.168.1.241|2025/05/02 01:04:08.399|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request starting HTTP/2 POST https://localhost:7234/api/accounts/login - application/json 120
+192.168.1.241|2025/05/02 01:04:08.492|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|1 candidate(s) found for the request path '/api/accounts/login'
+192.168.1.241|2025/05/02 01:04:08.548|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|Endpoint 'BookLibraryCleanArchitecture.Server.Controllers.AccountsController.Login (BookLibraryCleanArchitecture.Server)' with route pattern 'api/Accounts/Login' is valid for the request path '/api/accounts/login'
+192.168.1.241|2025/05/02 01:04:08.600|Debug|Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware|Request matched endpoint 'BookLibraryCleanArchitecture.Server.Controllers.AccountsController.Login (BookLibraryCleanArchitecture.Server)'
+192.168.1.241|2025/05/02 01:04:08.646|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|Static files was skipped as the request already matched an endpoint.
+192.168.1.241|2025/05/02 01:04:08.703|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|Static files was skipped as the request already matched an endpoint.
+192.168.1.241|2025/05/02 01:04:08.765|Debug|Microsoft.AspNetCore.Cors.Infrastructure.CorsService|The request has an origin header: 'https://localhost:1347'.
+192.168.1.241|2025/05/02 01:04:08.817|Info|Microsoft.AspNetCore.Cors.Infrastructure.CorsService|CORS policy execution successful.
+192.168.1.241|2025/05/02 01:04:08.989|Info|Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler|Failed to validate the token.
+192.168.1.241|2025/05/02 01:04:09.041|Info|Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler|Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '5/1/2025 8:23:35 PM', Current time (UTC): '5/1/2025 10:04:08 PM'.
+192.168.1.241|2025/05/02 01:04:09.093|Info|Microsoft.AspNetCore.Routing.EndpointMiddleware|Executing endpoint 'BookLibraryCleanArchitecture.Server.Controllers.AccountsController.Login (BookLibraryCleanArchitecture.Server)'
+192.168.1.241|2025/05/02 01:04:09.164|Info|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Route matched with {action = "Login", controller = "Accounts"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(BookLibraryCleanArchitecture.Application.Entities.DataTransferObjects.UserForAuthenticationDto) on controller BookLibraryCleanArchitecture.Server.Controllers.AccountsController (BookLibraryCleanArchitecture.Server).
+192.168.1.241|2025/05/02 01:04:09.212|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Execution plan of authorization filters (in the following order): None
+192.168.1.241|2025/05/02 01:04:09.257|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Execution plan of resource filters (in the following order): None
+192.168.1.241|2025/05/02 01:04:09.303|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Execution plan of action filters (in the following order): Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000), Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)
+192.168.1.241|2025/05/02 01:04:09.348|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Execution plan of exception filters (in the following order): None
+192.168.1.241|2025/05/02 01:04:09.398|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Execution plan of result filters (in the following order): Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)
+192.168.1.241|2025/05/02 01:04:09.456|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Executing controller factory for controller BookLibraryCleanArchitecture.Server.Controllers.AccountsController (BookLibraryCleanArchitecture.Server)
+192.168.1.241|2025/05/02 01:04:09.624|Debug|Microsoft.EntityFrameworkCore.Infrastructure|An 'IServiceProvider' was created for internal use by Entity Framework.
+192.168.1.241|2025/05/02 01:04:09.788|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Executed controller factory for controller BookLibraryCleanArchitecture.Server.Controllers.AccountsController (BookLibraryCleanArchitecture.Server)
+192.168.1.241|2025/05/02 01:04:09.848|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder|Attempting to bind parameter 'userForAuthentication' of type 'BookLibraryCleanArchitecture.Application.Entities.DataTransferObjects.UserForAuthenticationDto' ...
+192.168.1.241|2025/05/02 01:04:09.898|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinder|Attempting to bind parameter 'userForAuthentication' of type 'BookLibraryCleanArchitecture.Application.Entities.DataTransferObjects.UserForAuthenticationDto' using the name '' in request data ...
+192.168.1.241|2025/05/02 01:04:09.943|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinder|Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+192.168.1.241|2025/05/02 01:04:09.994|Debug|Microsoft.AspNetCore.Server.Kestrel|Connection id "0HNC8VG8GE0B8", Request id "0HNC8VG8GE0B8:00000003": started reading request body.
+192.168.1.241|2025/05/02 01:04:10.045|Debug|Microsoft.AspNetCore.Server.Kestrel|Connection id "0HNC8VG8GE0B8", Request id "0HNC8VG8GE0B8:00000003": done reading request body.
+192.168.1.241|2025/05/02 01:04:10.096|Debug|Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter|JSON input formatter succeeded, deserializing to type 'BookLibraryCleanArchitecture.Application.Entities.DataTransferObjects.UserForAuthenticationDto'
+192.168.1.241|2025/05/02 01:04:10.144|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinder|Done attempting to bind parameter 'userForAuthentication' of type 'BookLibraryCleanArchitecture.Application.Entities.DataTransferObjects.UserForAuthenticationDto'.
+192.168.1.241|2025/05/02 01:04:10.189|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder|Done attempting to bind parameter 'userForAuthentication' of type 'BookLibraryCleanArchitecture.Application.Entities.DataTransferObjects.UserForAuthenticationDto'.
+192.168.1.241|2025/05/02 01:04:10.238|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder|Attempting to validate the bound parameter 'userForAuthentication' of type 'BookLibraryCleanArchitecture.Application.Entities.DataTransferObjects.UserForAuthenticationDto' ...
+192.168.1.241|2025/05/02 01:04:10.290|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder|Done attempting to validate the bound parameter 'userForAuthentication' of type 'BookLibraryCleanArchitecture.Application.Entities.DataTransferObjects.UserForAuthenticationDto'.
+192.168.1.241|2025/05/02 01:04:10.392|Info|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Executing action method BookLibraryCleanArchitecture.Server.Controllers.AccountsController.Login (BookLibraryCleanArchitecture.Server) - Validation state: Valid
+192.168.1.241|2025/05/02 01:04:10.760|Debug|Microsoft.EntityFrameworkCore.Model|The index {'AuthorId'} was not created on entity type 'AuthorBook' as the properties are already covered by the index {'AuthorId', 'BookId'}.
+192.168.1.241|2025/05/02 01:04:10.806|Debug|Microsoft.EntityFrameworkCore.Model|The index {'UserId'} was not created on entity type 'IdentityUserRole<string>' as the properties are already covered by the index {'UserId', 'RoleId'}.
+192.168.1.241|2025/05/02 01:04:10.850|Debug|Microsoft.EntityFrameworkCore.Model|The index {'UserId'} was not created on entity type 'IdentityUserToken<string>' as the properties are already covered by the index {'UserId', 'LoginProvider', 'Name'}.
+192.168.1.241|2025/05/02 01:04:11.014|Debug|Microsoft.EntityFrameworkCore.Model.Validation|The property 'BookLoan.ApplicationUserId' was created in shadow state because there are no eligible CLR members with a matching name.
+192.168.1.241|2025/05/02 01:04:11.075|Debug|Microsoft.EntityFrameworkCore.Model.Validation|The property 'Reservation.ApplicationUserId' was created in shadow state because there are no eligible CLR members with a matching name.
+192.168.1.241|2025/05/02 01:04:11.126|Debug|Microsoft.EntityFrameworkCore.Model.Validation|The property 'WaitingList.ApplicationUserId' was created in shadow state because there are no eligible CLR members with a matching name.
+192.168.1.241|2025/05/02 01:04:11.287|Debug|Microsoft.EntityFrameworkCore.Infrastructure|Entity Framework Core 8.0.13 initialized 'ApplicationDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.13' with options: MigrationsAssembly=BookLibraryCleanArchitecture.Infrastructure 
+192.168.1.241|2025/05/02 01:04:11.410|Debug|Microsoft.EntityFrameworkCore.Query|Compiling query expression: 
+'DbSet<ApplicationUser>()
+    .FirstOrDefault(u => u.NormalizedUserName == __normalizedUserName_0)'
+192.168.1.241|2025/05/02 01:04:11.587|Debug|Microsoft.EntityFrameworkCore.Query|Generated query execution expression: 
+'queryContext => ShapedQueryCompilingExpressionVisitor.SingleOrDefaultAsync<ApplicationUser>(
+    asyncEnumerable: new SingleQueryingEnumerable<ApplicationUser>(
+        (RelationalQueryContext)queryContext, 
+        RelationalCommandCache.QueryExpression(
+            Projection Mapping:
+                EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: ApplicationUser.Id (string) Required PK AfterSave:Throw, 0], [Property: ApplicationUser.AccessFailedCount (int) Required, 1], [Property: ApplicationUser.Address (string), 2], [Property: ApplicationUser.BirthDate (DateTime) Required, 3], [Property: ApplicationUser.ConcurrencyStamp (string) Concurrency, 4], [Property: ApplicationUser.Email (string) MaxLength(256), 5], [Property: ApplicationUser.EmailConfirmed (bool) Required, 6], [Property: ApplicationUser.FirstName (string), 7], [Property: ApplicationUser.LastName (string), 8], [Property: ApplicationUser.LockoutEnabled (bool) Required, 9], [Property: ApplicationUser.LockoutEnd (DateTimeOffset?), 10], [Property: ApplicationUser.NormalizedEmail (string) Index MaxLength(256), 11], [Property: ApplicationUser.NormalizedUserName (string) Index MaxLength(256), 12], [Property: ApplicationUser.PasswordHash (string), 13], [Property: ApplicationUser.PhoneNumber (string), 14], [Property: ApplicationUser.PhoneNumberConfirmed (bool) Required, 15], [Property: ApplicationUser.SecurityStamp (string), 16], [Property: ApplicationUser.Status (UserStatus) Required, 17], [Property: ApplicationUser.TwoFactorEnabled (bool) Required, 18], [Property: ApplicationUser.UserName (string) MaxLength(256), 19] }
+            SELECT TOP(1) a.Id, a.AccessFailedCount, a.Address, a.BirthDate, a.ConcurrencyStamp, a.Email, a.EmailConfirmed, a.FirstName, a.LastName, a.LockoutEnabled, a.LockoutEnd, a.NormalizedEmail, a.NormalizedUserName, a.PasswordHash, a.PhoneNumber, a.PhoneNumberConfirmed, a.SecurityStamp, a.Status, a.TwoFactorEnabled, a.UserName
+            FROM AspNetUsers AS a
+            WHERE a.NormalizedUserName == @__normalizedUserName_0), 
+        null, 
+        Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, ApplicationUser>, 
+        BookLibraryCleanArchitecture.Infrastructure.Persistence.ApplicationDbContext, 
+        False, 
+        False, 
+        True
+    ), 
+    cancellationToken: queryContext.CancellationToken)'
+192.168.1.241|2025/05/02 01:04:11.669|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Creating DbConnection.
+192.168.1.241|2025/05/02 01:04:11.741|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Created DbConnection. (70ms).
+192.168.1.241|2025/05/02 01:04:11.794|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Opening connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:04:12.062|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Opened connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:04:12.123|Debug|Microsoft.EntityFrameworkCore.Database.Command|Creating DbCommand for 'ExecuteReader'.
+192.168.1.241|2025/05/02 01:04:12.182|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request starting HTTP/2 POST https://localhost:7234/api/accounts/login - application/json 120
+192.168.1.241|2025/05/02 01:04:12.182|Debug|Microsoft.EntityFrameworkCore.Database.Command|Created DbCommand for 'ExecuteReader' (65ms).
+192.168.1.241|2025/05/02 01:04:12.241|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|1 candidate(s) found for the request path '/api/accounts/login'
+192.168.1.241|2025/05/02 01:04:12.307|Debug|Microsoft.EntityFrameworkCore.Database.Command|Initialized DbCommand for 'ExecuteReader' (184ms).
+192.168.1.241|2025/05/02 01:04:12.356|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|Endpoint 'BookLibraryCleanArchitecture.Server.Controllers.AccountsController.Login (BookLibraryCleanArchitecture.Server)' with route pattern 'api/Accounts/Login' is valid for the request path '/api/accounts/login'
+192.168.1.241|2025/05/02 01:04:12.419|Debug|Microsoft.EntityFrameworkCore.Database.Command|Executing DbCommand [Parameters=[@__normalizedUserName_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[BirthDate], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[Status], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @__normalizedUserName_0
+192.168.1.241|2025/05/02 01:04:12.476|Debug|Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware|Request matched endpoint 'BookLibraryCleanArchitecture.Server.Controllers.AccountsController.Login (BookLibraryCleanArchitecture.Server)'
+192.168.1.241|2025/05/02 01:04:12.578|Info|Microsoft.EntityFrameworkCore.Database.Command|Executed DbCommand (163ms) [Parameters=[@__normalizedUserName_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[BirthDate], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[Status], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @__normalizedUserName_0
+192.168.1.241|2025/05/02 01:04:12.592|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|Static files was skipped as the request already matched an endpoint.
+192.168.1.241|2025/05/02 01:04:12.676|Debug|Microsoft.EntityFrameworkCore.ChangeTracking|Context 'ApplicationDbContext' started tracking 'ApplicationUser' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+192.168.1.241|2025/05/02 01:04:12.693|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|Static files was skipped as the request already matched an endpoint.
+192.168.1.241|2025/05/02 01:04:12.797|Debug|Microsoft.EntityFrameworkCore.Database.Command|Closing data reader to 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:04:12.812|Debug|Microsoft.AspNetCore.Cors.Infrastructure.CorsService|The request has an origin header: 'https://localhost:1347'.
+192.168.1.241|2025/05/02 01:04:12.869|Debug|Microsoft.EntityFrameworkCore.Database.Command|A data reader for 'BookLibraryCleanDB' on server '.\SQLEXPRESS' is being disposed after spending 221ms reading results.
+192.168.1.241|2025/05/02 01:04:12.914|Info|Microsoft.AspNetCore.Cors.Infrastructure.CorsService|CORS policy execution successful.
+192.168.1.241|2025/05/02 01:04:12.966|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Closing connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:04:13.014|Info|Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler|Failed to validate the token.
+192.168.1.241|2025/05/02 01:04:13.066|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Closed connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS' (99ms).
+192.168.1.241|2025/05/02 01:04:13.113|Info|Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler|Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '5/1/2025 8:23:35 PM', Current time (UTC): '5/1/2025 10:04:13 PM'.
+192.168.1.241|2025/05/02 01:04:13.229|Info|Microsoft.AspNetCore.Routing.EndpointMiddleware|Executing endpoint 'BookLibraryCleanArchitecture.Server.Controllers.AccountsController.Login (BookLibraryCleanArchitecture.Server)'
+192.168.1.241|2025/05/02 01:04:13.244|Debug|Microsoft.EntityFrameworkCore.Query|Compiling query expression: 
+'DbSet<IdentityUserRole<string>>()
+    .Join(
+        inner: DbSet<IdentityRole>(), 
+        outerKeySelector: userRole => userRole.RoleId, 
+        innerKeySelector: role => role.Id, 
+        resultSelector: (userRole, role) => new { 
+            userRole = userRole, 
+            role = role
+         })
+    .Where(<>h__TransparentIdentifier0 => <>h__TransparentIdentifier0.userRole.UserId.Equals(__userId_0))
+    .Select(<>h__TransparentIdentifier0 => <>h__TransparentIdentifier0.role.Name)'
+192.168.1.241|2025/05/02 01:04:13.281|Info|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Route matched with {action = "Login", controller = "Accounts"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(BookLibraryCleanArchitecture.Application.Entities.DataTransferObjects.UserForAuthenticationDto) on controller BookLibraryCleanArchitecture.Server.Controllers.AccountsController (BookLibraryCleanArchitecture.Server).
+192.168.1.241|2025/05/02 01:04:13.363|Debug|Microsoft.EntityFrameworkCore.Query|Generated query execution expression: 
+'queryContext => new SingleQueryingEnumerable<string>(
+    (RelationalQueryContext)queryContext, 
+    RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> 0
+        SELECT a0.Name
+        FROM AspNetUserRoles AS a
+        INNER JOIN AspNetRoles AS a0 ON a.RoleId == a0.Id
+        WHERE a.UserId == @__userId_0), 
+    null, 
+    Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, string>, 
+    BookLibraryCleanArchitecture.Infrastructure.Persistence.ApplicationDbContext, 
+    False, 
+    False, 
+    True
+)'
+192.168.1.241|2025/05/02 01:04:13.392|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Execution plan of authorization filters (in the following order): None
+192.168.1.241|2025/05/02 01:04:13.448|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Opening connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:04:13.498|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Execution plan of resource filters (in the following order): None
+192.168.1.241|2025/05/02 01:04:13.555|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Opened connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:04:13.603|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Execution plan of action filters (in the following order): Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000), Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)
+192.168.1.241|2025/05/02 01:04:13.655|Debug|Microsoft.EntityFrameworkCore.Database.Command|Creating DbCommand for 'ExecuteReader'.
+192.168.1.241|2025/05/02 01:04:13.710|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Execution plan of exception filters (in the following order): None
+192.168.1.241|2025/05/02 01:04:13.774|Debug|Microsoft.EntityFrameworkCore.Database.Command|Created DbCommand for 'ExecuteReader' (118ms).
+192.168.1.241|2025/05/02 01:04:13.841|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Execution plan of result filters (in the following order): Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)
+192.168.1.241|2025/05/02 01:04:13.905|Debug|Microsoft.EntityFrameworkCore.Database.Command|Initialized DbCommand for 'ExecuteReader' (250ms).
+192.168.1.241|2025/05/02 01:04:13.963|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Executing controller factory for controller BookLibraryCleanArchitecture.Server.Controllers.AccountsController (BookLibraryCleanArchitecture.Server)
+192.168.1.241|2025/05/02 01:04:14.018|Debug|Microsoft.EntityFrameworkCore.Database.Command|Executing DbCommand [Parameters=[@__userId_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+192.168.1.241|2025/05/02 01:04:14.073|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Executed controller factory for controller BookLibraryCleanArchitecture.Server.Controllers.AccountsController (BookLibraryCleanArchitecture.Server)
+192.168.1.241|2025/05/02 01:04:14.140|Info|Microsoft.EntityFrameworkCore.Database.Command|Executed DbCommand (122ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+192.168.1.241|2025/05/02 01:04:14.184|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder|Attempting to bind parameter 'userForAuthentication' of type 'BookLibraryCleanArchitecture.Application.Entities.DataTransferObjects.UserForAuthenticationDto' ...
+192.168.1.241|2025/05/02 01:04:14.241|Debug|Microsoft.EntityFrameworkCore.Database.Command|Closing data reader to 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:04:14.293|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinder|Attempting to bind parameter 'userForAuthentication' of type 'BookLibraryCleanArchitecture.Application.Entities.DataTransferObjects.UserForAuthenticationDto' using the name '' in request data ...
+192.168.1.241|2025/05/02 01:04:14.349|Debug|Microsoft.EntityFrameworkCore.Database.Command|A data reader for 'BookLibraryCleanDB' on server '.\SQLEXPRESS' is being disposed after spending 108ms reading results.
+192.168.1.241|2025/05/02 01:04:14.401|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinder|Selected input formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter' for content type 'application/json'.
+192.168.1.241|2025/05/02 01:04:14.457|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Closing connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:04:14.513|Debug|Microsoft.AspNetCore.Server.Kestrel|Connection id "0HNC8VG8GE0B8", Request id "0HNC8VG8GE0B8:00000005": started reading request body.
+192.168.1.241|2025/05/02 01:04:14.567|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Closed connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS' (110ms).
+192.168.1.241|2025/05/02 01:04:14.626|Debug|Microsoft.AspNetCore.Server.Kestrel|Connection id "0HNC8VG8GE0B8", Request id "0HNC8VG8GE0B8:00000005": done reading request body.
+192.168.1.241|2025/05/02 01:04:14.701|Info|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Executed action method BookLibraryCleanArchitecture.Server.Controllers.AccountsController.Login (BookLibraryCleanArchitecture.Server), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 4259.7459ms.
+192.168.1.241|2025/05/02 01:04:14.741|Debug|Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonInputFormatter|JSON input formatter succeeded, deserializing to type 'BookLibraryCleanArchitecture.Application.Entities.DataTransferObjects.UserForAuthenticationDto'
+192.168.1.241|2025/05/02 01:04:14.802|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.DefaultOutputFormatterSelector|List of registered output formatters, in the following order: Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter
+192.168.1.241|2025/05/02 01:04:14.849|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinder|Done attempting to bind parameter 'userForAuthentication' of type 'BookLibraryCleanArchitecture.Application.Entities.DataTransferObjects.UserForAuthenticationDto'.
+192.168.1.241|2025/05/02 01:04:14.903|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.DefaultOutputFormatterSelector|No information found on request to perform content negotiation.
+192.168.1.241|2025/05/02 01:04:14.953|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder|Done attempting to bind parameter 'userForAuthentication' of type 'BookLibraryCleanArchitecture.Application.Entities.DataTransferObjects.UserForAuthenticationDto'.
+192.168.1.241|2025/05/02 01:04:15.002|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.DefaultOutputFormatterSelector|Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+192.168.1.241|2025/05/02 01:04:15.049|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder|Attempting to validate the bound parameter 'userForAuthentication' of type 'BookLibraryCleanArchitecture.Application.Entities.DataTransferObjects.UserForAuthenticationDto' ...
+192.168.1.241|2025/05/02 01:04:15.096|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.DefaultOutputFormatterSelector|Attempting to select the first formatter in the output formatters list which can write the result.
+192.168.1.241|2025/05/02 01:04:15.142|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder|Done attempting to validate the bound parameter 'userForAuthentication' of type 'BookLibraryCleanArchitecture.Application.Entities.DataTransferObjects.UserForAuthenticationDto'.
+192.168.1.241|2025/05/02 01:04:15.187|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.DefaultOutputFormatterSelector|Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+192.168.1.241|2025/05/02 01:04:15.243|Info|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Executing action method BookLibraryCleanArchitecture.Server.Controllers.AccountsController.Login (BookLibraryCleanArchitecture.Server) - Validation state: Valid
+192.168.1.241|2025/05/02 01:04:15.287|Info|Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor|Executing OkObjectResult, writing value of type 'BookLibraryCleanArchitecture.Application.Entities.DataTransferObjects.AuthResponseDto'.
+192.168.1.241|2025/05/02 01:04:15.367|Debug|Microsoft.EntityFrameworkCore.Infrastructure|Entity Framework Core 8.0.13 initialized 'ApplicationDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.13' with options: MigrationsAssembly=BookLibraryCleanArchitecture.Infrastructure 
+192.168.1.241|2025/05/02 01:04:15.389|Info|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Executed action BookLibraryCleanArchitecture.Server.Controllers.AccountsController.Login (BookLibraryCleanArchitecture.Server) in 5937.0703ms
+192.168.1.241|2025/05/02 01:04:15.433|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Creating DbConnection.
+192.168.1.241|2025/05/02 01:04:15.476|Info|Microsoft.AspNetCore.Routing.EndpointMiddleware|Executed endpoint 'BookLibraryCleanArchitecture.Server.Controllers.AccountsController.Login (BookLibraryCleanArchitecture.Server)'
+192.168.1.241|2025/05/02 01:04:15.521|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Created DbConnection. (87ms).
+192.168.1.241|2025/05/02 01:04:15.568|Debug|Microsoft.EntityFrameworkCore.Infrastructure|'ApplicationDbContext' disposed.
+192.168.1.241|2025/05/02 01:04:15.618|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Opening connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:04:15.666|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Disposing connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:04:15.709|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Opened connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:04:15.756|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Disposed connection to database '' on server '' (89ms).
+192.168.1.241|2025/05/02 01:04:15.799|Debug|Microsoft.EntityFrameworkCore.Database.Command|Creating DbCommand for 'ExecuteReader'.
+192.168.1.241|2025/05/02 01:04:15.846|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request finished HTTP/2 POST https://localhost:7234/api/accounts/login - 200 - application/json;+charset=utf-8 7445.4004ms
+192.168.1.241|2025/05/02 01:04:15.892|Debug|Microsoft.EntityFrameworkCore.Database.Command|Created DbCommand for 'ExecuteReader' (92ms).
+192.168.1.241|2025/05/02 01:04:15.982|Debug|Microsoft.EntityFrameworkCore.Database.Command|Initialized DbCommand for 'ExecuteReader' (182ms).
+192.168.1.241|2025/05/02 01:04:16.031|Debug|Microsoft.EntityFrameworkCore.Database.Command|Executing DbCommand [Parameters=[@__normalizedUserName_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[BirthDate], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[Status], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @__normalizedUserName_0
+192.168.1.241|2025/05/02 01:04:16.091|Info|Microsoft.EntityFrameworkCore.Database.Command|Executed DbCommand (60ms) [Parameters=[@__normalizedUserName_0='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[Address], [a].[BirthDate], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[FirstName], [a].[LastName], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[Status], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @__normalizedUserName_0
+192.168.1.241|2025/05/02 01:04:16.148|Debug|Microsoft.EntityFrameworkCore.ChangeTracking|Context 'ApplicationDbContext' started tracking 'ApplicationUser' entity. Consider using 'DbContextOptionsBuilder.EnableSensitiveDataLogging' to see key values.
+192.168.1.241|2025/05/02 01:04:16.198|Debug|Microsoft.EntityFrameworkCore.Database.Command|Closing data reader to 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:04:16.249|Debug|Microsoft.EntityFrameworkCore.Database.Command|A data reader for 'BookLibraryCleanDB' on server '.\SQLEXPRESS' is being disposed after spending 101ms reading results.
+192.168.1.241|2025/05/02 01:04:16.296|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Closing connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:04:16.345|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Closed connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS' (48ms).
+192.168.1.241|2025/05/02 01:04:16.463|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Opening connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:04:16.517|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Opened connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:04:16.564|Debug|Microsoft.EntityFrameworkCore.Database.Command|Creating DbCommand for 'ExecuteReader'.
+192.168.1.241|2025/05/02 01:04:16.607|Debug|Microsoft.EntityFrameworkCore.Database.Command|Created DbCommand for 'ExecuteReader' (43ms).
+192.168.1.241|2025/05/02 01:04:16.654|Debug|Microsoft.EntityFrameworkCore.Database.Command|Initialized DbCommand for 'ExecuteReader' (91ms).
+192.168.1.241|2025/05/02 01:04:16.705|Debug|Microsoft.EntityFrameworkCore.Database.Command|Executing DbCommand [Parameters=[@__userId_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+192.168.1.241|2025/05/02 01:04:16.754|Info|Microsoft.EntityFrameworkCore.Database.Command|Executed DbCommand (49ms) [Parameters=[@__userId_0='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+SELECT [a0].[Name]
+FROM [AspNetUserRoles] AS [a]
+INNER JOIN [AspNetRoles] AS [a0] ON [a].[RoleId] = [a0].[Id]
+WHERE [a].[UserId] = @__userId_0
+192.168.1.241|2025/05/02 01:04:16.805|Debug|Microsoft.EntityFrameworkCore.Database.Command|Closing data reader to 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:04:16.855|Debug|Microsoft.EntityFrameworkCore.Database.Command|A data reader for 'BookLibraryCleanDB' on server '.\SQLEXPRESS' is being disposed after spending 50ms reading results.
+192.168.1.241|2025/05/02 01:04:16.907|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Closing connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:04:16.954|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Closed connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS' (46ms).
+192.168.1.241|2025/05/02 01:04:17.000|Info|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Executed action method BookLibraryCleanArchitecture.Server.Controllers.AccountsController.Login (BookLibraryCleanArchitecture.Server), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 1665.2398ms.
+192.168.1.241|2025/05/02 01:04:17.049|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.DefaultOutputFormatterSelector|List of registered output formatters, in the following order: Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter
+192.168.1.241|2025/05/02 01:04:17.097|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.DefaultOutputFormatterSelector|No information found on request to perform content negotiation.
+192.168.1.241|2025/05/02 01:04:17.149|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.DefaultOutputFormatterSelector|Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+192.168.1.241|2025/05/02 01:04:17.200|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.DefaultOutputFormatterSelector|Attempting to select the first formatter in the output formatters list which can write the result.
+192.168.1.241|2025/05/02 01:04:17.253|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.DefaultOutputFormatterSelector|Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+192.168.1.241|2025/05/02 01:04:17.309|Info|Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor|Executing OkObjectResult, writing value of type 'BookLibraryCleanArchitecture.Application.Entities.DataTransferObjects.AuthResponseDto'.
+192.168.1.241|2025/05/02 01:04:17.360|Info|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Executed action BookLibraryCleanArchitecture.Server.Controllers.AccountsController.Login (BookLibraryCleanArchitecture.Server) in 3397.4719ms
+192.168.1.241|2025/05/02 01:04:17.409|Info|Microsoft.AspNetCore.Routing.EndpointMiddleware|Executed endpoint 'BookLibraryCleanArchitecture.Server.Controllers.AccountsController.Login (BookLibraryCleanArchitecture.Server)'
+192.168.1.241|2025/05/02 01:04:17.457|Debug|Microsoft.EntityFrameworkCore.Infrastructure|'ApplicationDbContext' disposed.
+192.168.1.241|2025/05/02 01:04:17.513|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Disposing connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:04:17.561|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Disposed connection to database '' on server '' (48ms).
+192.168.1.241|2025/05/02 01:04:17.610|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request finished HTTP/2 POST https://localhost:7234/api/accounts/login - 200 - application/json;+charset=utf-8 5426.7010ms
+192.168.1.241|2025/05/02 01:04:18.239|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request starting HTTP/2 OPTIONS https://localhost:7234/books/getBySearchCriteriaAsync?pageIndex=0&pageSize=10&sortColumn=title&sortDirection=asc&filters%5Btitle%5D=&filters%5BreleaseYear%5D=&filters%5Bgenre%5D=&filters%5Bstatus%5D= - - -
+192.168.1.241|2025/05/02 01:04:18.301|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|1 candidate(s) found for the request path '/books/getBySearchCriteriaAsync'
+192.168.1.241|2025/05/02 01:04:18.358|Debug|Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware|Request matched endpoint '405 HTTP Method Not Supported'
+192.168.1.241|2025/05/02 01:04:18.417|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|Static files was skipped as the request already matched an endpoint.
+192.168.1.241|2025/05/02 01:04:18.476|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|Static files was skipped as the request already matched an endpoint.
+192.168.1.241|2025/05/02 01:04:18.538|Debug|Microsoft.AspNetCore.Cors.Infrastructure.CorsService|The request has an origin header: 'https://localhost:1347'.
+192.168.1.241|2025/05/02 01:04:18.594|Info|Microsoft.AspNetCore.Cors.Infrastructure.CorsService|CORS policy execution successful.
+192.168.1.241|2025/05/02 01:04:18.642|Debug|Microsoft.AspNetCore.Cors.Infrastructure.CorsService|The request is a preflight request.
+192.168.1.241|2025/05/02 01:04:18.690|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request finished HTTP/2 OPTIONS https://localhost:7234/books/getBySearchCriteriaAsync?pageIndex=0&pageSize=10&sortColumn=title&sortDirection=asc&filters%5Btitle%5D=&filters%5BreleaseYear%5D=&filters%5Bgenre%5D=&filters%5Bstatus%5D= - 204 - - 449.2839ms
+192.168.1.241|2025/05/02 01:04:18.692|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request starting HTTP/2 GET https://localhost:7234/books/getBySearchCriteriaAsync?pageIndex=0&pageSize=10&sortColumn=title&sortDirection=asc&filters%5Btitle%5D=&filters%5BreleaseYear%5D=&filters%5Bgenre%5D=&filters%5Bstatus%5D= - - -
+192.168.1.241|2025/05/02 01:04:18.793|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|2 candidate(s) found for the request path '/books/getBySearchCriteriaAsync'
+192.168.1.241|2025/05/02 01:04:18.848|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|Endpoint 'BookLibraryCleanArchitecture.Server.Controllers.BooksController.GetBySearchCriteriaAsync (BookLibraryCleanArchitecture.Server)' with route pattern 'Books/getBySearchCriteriaAsync' is valid for the request path '/books/getBySearchCriteriaAsync'
+192.168.1.241|2025/05/02 01:04:18.897|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|Endpoint 'Fallback {*path:nonfile}' with route pattern '{*path:nonfile}' is valid for the request path '/books/getBySearchCriteriaAsync'
+192.168.1.241|2025/05/02 01:04:18.949|Debug|Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware|Request matched endpoint 'BookLibraryCleanArchitecture.Server.Controllers.BooksController.GetBySearchCriteriaAsync (BookLibraryCleanArchitecture.Server)'
+192.168.1.241|2025/05/02 01:04:19.000|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|Static files was skipped as the request already matched an endpoint.
+192.168.1.241|2025/05/02 01:04:19.053|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|Static files was skipped as the request already matched an endpoint.
+192.168.1.241|2025/05/02 01:04:19.114|Debug|Microsoft.AspNetCore.Cors.Infrastructure.CorsService|The request has an origin header: 'https://localhost:1347'.
+192.168.1.241|2025/05/02 01:04:19.169|Info|Microsoft.AspNetCore.Cors.Infrastructure.CorsService|CORS policy execution successful.
+192.168.1.241|2025/05/02 01:04:19.231|Debug|Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler|Successfully validated the token.
+192.168.1.241|2025/05/02 01:04:19.288|Debug|Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler|AuthenticationScheme: Bearer was successfully authenticated.
+192.168.1.241|2025/05/02 01:04:19.336|Debug|Microsoft.AspNetCore.Authorization.DefaultAuthorizationService|Authorization was successful.
+192.168.1.241|2025/05/02 01:04:19.402|Info|Microsoft.AspNetCore.Routing.EndpointMiddleware|Executing endpoint 'BookLibraryCleanArchitecture.Server.Controllers.BooksController.GetBySearchCriteriaAsync (BookLibraryCleanArchitecture.Server)'
+192.168.1.241|2025/05/02 01:04:19.458|Info|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Route matched with {action = "GetBySearchCriteria", controller = "Books"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetBySearchCriteriaAsync(BookLibraryCleanArchitecture.Server.Models.ApiParameters.PaginatedListQueryParameters) on controller BookLibraryCleanArchitecture.Server.Controllers.BooksController (BookLibraryCleanArchitecture.Server).
+192.168.1.241|2025/05/02 01:04:19.524|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Execution plan of authorization filters (in the following order): None
+192.168.1.241|2025/05/02 01:04:19.579|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Execution plan of resource filters (in the following order): None
+192.168.1.241|2025/05/02 01:04:19.648|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Execution plan of action filters (in the following order): Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000), Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)
+192.168.1.241|2025/05/02 01:04:19.717|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Execution plan of exception filters (in the following order): None
+192.168.1.241|2025/05/02 01:04:19.784|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Execution plan of result filters (in the following order): Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)
+192.168.1.241|2025/05/02 01:04:19.846|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Executing controller factory for controller BookLibraryCleanArchitecture.Server.Controllers.BooksController (BookLibraryCleanArchitecture.Server)
+192.168.1.241|2025/05/02 01:04:19.898|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Executed controller factory for controller BookLibraryCleanArchitecture.Server.Controllers.BooksController (BookLibraryCleanArchitecture.Server)
+192.168.1.241|2025/05/02 01:04:19.956|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder|Attempting to bind parameter 'parameters' of type 'BookLibraryCleanArchitecture.Server.Models.ApiParameters.PaginatedListQueryParameters' ...
+192.168.1.241|2025/05/02 01:04:20.005|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinder|Attempting to bind parameter 'parameters' of type 'BookLibraryCleanArchitecture.Server.Models.ApiParameters.PaginatedListQueryParameters' using the name '' in request data ...
+192.168.1.241|2025/05/02 01:04:20.059|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinder|Attempting to bind property 'BookLibraryCleanArchitecture.Server.Models.ApiParameters.PaginatedListQueryParameters.SortDirection' of type 'System.String' using the name 'SortDirection' in request data ...
+192.168.1.241|2025/05/02 01:04:20.111|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinder|Done attempting to bind property 'BookLibraryCleanArchitecture.Server.Models.ApiParameters.PaginatedListQueryParameters.SortDirection' of type 'System.String'.
+192.168.1.241|2025/05/02 01:04:20.160|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinder|Attempting to bind property 'BookLibraryCleanArchitecture.Server.Models.ApiParameters.PaginatedListQueryParameters.PageIndex' of type 'System.Int32' using the name 'PageIndex' in request data ...
+192.168.1.241|2025/05/02 01:04:20.207|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinder|Done attempting to bind property 'BookLibraryCleanArchitecture.Server.Models.ApiParameters.PaginatedListQueryParameters.PageIndex' of type 'System.Int32'.
+192.168.1.241|2025/05/02 01:04:20.253|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinder|Attempting to bind property 'BookLibraryCleanArchitecture.Server.Models.ApiParameters.PaginatedListQueryParameters.PageSize' of type 'System.Int32' using the name 'PageSize' in request data ...
+192.168.1.241|2025/05/02 01:04:20.299|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinder|Done attempting to bind property 'BookLibraryCleanArchitecture.Server.Models.ApiParameters.PaginatedListQueryParameters.PageSize' of type 'System.Int32'.
+192.168.1.241|2025/05/02 01:04:20.347|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinder|Attempting to bind property 'BookLibraryCleanArchitecture.Server.Models.ApiParameters.PaginatedListQueryParameters.SortColumn' of type 'System.String' using the name 'SortColumn' in request data ...
+192.168.1.241|2025/05/02 01:04:20.397|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinder|Done attempting to bind property 'BookLibraryCleanArchitecture.Server.Models.ApiParameters.PaginatedListQueryParameters.SortColumn' of type 'System.String'.
+192.168.1.241|2025/05/02 01:04:20.454|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinder|Attempting to bind property 'BookLibraryCleanArchitecture.Server.Models.ApiParameters.PaginatedListQueryParameters.Filters' of type 'System.Collections.Generic.Dictionary`2[System.String,System.String]' using the name 'Filters' in request data ...
+192.168.1.241|2025/05/02 01:04:20.508|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinder|Could not bind to collection using a format like Filters=value1&Filters=value2
+192.168.1.241|2025/05/02 01:04:20.562|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinder|Attempting to bind collection of KeyValuePair. Example formats include: [0].Key=key1&[0].Value=value1&[1].Key=key2&[1].Value=value2, Filters[0].Key=key1&Filters[0].Value=value1&Filters[1].Key=key2&Filters[1].Value=value2, Filters[key1]=value1&Filters[key2]=value2
+192.168.1.241|2025/05/02 01:04:20.614|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinder|Attempting to bind model of type 'System.Collections.Generic.KeyValuePair`2[System.String,System.String]' using the name 'Filters[0]' in request data ...
+192.168.1.241|2025/05/02 01:04:20.663|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinder|Attempting to bind property 'System.Collections.Generic.KeyValuePair`2[System.String,System.String].Key' of type 'System.String' using the name 'Filters[0].Key' in request data ...
+192.168.1.241|2025/05/02 01:04:20.715|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinder|Could not find a value in the request with name 'Filters[0].Key' for binding property 'System.Collections.Generic.KeyValuePair`2[System.String,System.String].Key' of type 'System.String'.
+192.168.1.241|2025/05/02 01:04:20.764|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinder|Done attempting to bind property 'System.Collections.Generic.KeyValuePair`2[System.String,System.String].Key' of type 'System.String'.
+192.168.1.241|2025/05/02 01:04:20.813|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinder|Attempting to bind property 'System.Collections.Generic.KeyValuePair`2[System.String,System.String].Value' of type 'System.String' using the name 'Filters[0].Value' in request data ...
+192.168.1.241|2025/05/02 01:04:20.862|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinder|Could not find a value in the request with name 'Filters[0].Value' for binding property 'System.Collections.Generic.KeyValuePair`2[System.String,System.String].Value' of type 'System.String'.
+192.168.1.241|2025/05/02 01:04:20.916|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinder|Done attempting to bind property 'System.Collections.Generic.KeyValuePair`2[System.String,System.String].Value' of type 'System.String'.
+192.168.1.241|2025/05/02 01:04:20.966|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinder|Done attempting to bind model of type 'System.Collections.Generic.KeyValuePair`2[System.String,System.String]' using the name 'Filters[0]'.
+192.168.1.241|2025/05/02 01:04:21.015|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinder|Done attempting to bind property 'BookLibraryCleanArchitecture.Server.Models.ApiParameters.PaginatedListQueryParameters.Filters' of type 'System.Collections.Generic.Dictionary`2[System.String,System.String]'.
+192.168.1.241|2025/05/02 01:04:21.066|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinder|Attempting to bind model with name 'Filters' using the format Filters[key1]=value1&Filters[key2]=value2
+192.168.1.241|2025/05/02 01:04:21.118|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinder|Attempting to bind property 'System.Collections.Generic.KeyValuePair`2[System.String,System.String].Value' of type 'System.String' using the name 'filters[title]' in request data ...
+192.168.1.241|2025/05/02 01:04:21.169|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinder|Done attempting to bind property 'System.Collections.Generic.KeyValuePair`2[System.String,System.String].Value' of type 'System.String'.
+192.168.1.241|2025/05/02 01:04:21.220|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinder|Attempting to bind property 'System.Collections.Generic.KeyValuePair`2[System.String,System.String].Value' of type 'System.String' using the name 'filters[releaseYear]' in request data ...
+192.168.1.241|2025/05/02 01:04:21.270|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinder|Done attempting to bind property 'System.Collections.Generic.KeyValuePair`2[System.String,System.String].Value' of type 'System.String'.
+192.168.1.241|2025/05/02 01:04:21.320|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinder|Attempting to bind property 'System.Collections.Generic.KeyValuePair`2[System.String,System.String].Value' of type 'System.String' using the name 'filters[genre]' in request data ...
+192.168.1.241|2025/05/02 01:04:21.379|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinder|Done attempting to bind property 'System.Collections.Generic.KeyValuePair`2[System.String,System.String].Value' of type 'System.String'.
+192.168.1.241|2025/05/02 01:04:21.427|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinder|Attempting to bind property 'System.Collections.Generic.KeyValuePair`2[System.String,System.String].Value' of type 'System.String' using the name 'filters[status]' in request data ...
+192.168.1.241|2025/05/02 01:04:21.476|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinder|Done attempting to bind property 'System.Collections.Generic.KeyValuePair`2[System.String,System.String].Value' of type 'System.String'.
+192.168.1.241|2025/05/02 01:04:21.525|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinder|Done attempting to bind parameter 'parameters' of type 'BookLibraryCleanArchitecture.Server.Models.ApiParameters.PaginatedListQueryParameters'.
+192.168.1.241|2025/05/02 01:04:21.574|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder|Done attempting to bind parameter 'parameters' of type 'BookLibraryCleanArchitecture.Server.Models.ApiParameters.PaginatedListQueryParameters'.
+192.168.1.241|2025/05/02 01:04:21.622|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder|Attempting to validate the bound parameter 'parameters' of type 'BookLibraryCleanArchitecture.Server.Models.ApiParameters.PaginatedListQueryParameters' ...
+192.168.1.241|2025/05/02 01:04:21.674|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.ParameterBinder|Done attempting to validate the bound parameter 'parameters' of type 'BookLibraryCleanArchitecture.Server.Models.ApiParameters.PaginatedListQueryParameters'.
+192.168.1.241|2025/05/02 01:04:21.747|Info|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Executing action method BookLibraryCleanArchitecture.Server.Controllers.BooksController.GetBySearchCriteriaAsync (BookLibraryCleanArchitecture.Server) - Validation state: Valid
+192.168.1.241|2025/05/02 01:04:21.813|Debug|Microsoft.EntityFrameworkCore.Infrastructure|Entity Framework Core 8.0.13 initialized 'ApplicationDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.13' with options: MigrationsAssembly=BookLibraryCleanArchitecture.Infrastructure 
+192.168.1.241|2025/05/02 01:04:21.865|Debug|Microsoft.EntityFrameworkCore.Query|Compiling query expression: 
+'DbSet<Book>()
+    .AsNoTracking()'
+192.168.1.241|2025/05/02 01:04:21.916|Debug|Microsoft.EntityFrameworkCore.Query|Generated query execution expression: 
+'queryContext => new SingleQueryingEnumerable<Book>(
+    (RelationalQueryContext)queryContext, 
+    RelationalCommandCache.QueryExpression(
+        Projection Mapping:
+            EmptyProjectionMember -> Dictionary<IProperty, int> { [Property: Book.Id (int) Required PK AfterSave:Throw ValueGenerated.OnAdd, 0], [Property: Book.CreatedBy (Guid?), 1], [Property: Book.CreatedOn (DateTime) Required, 2], [Property: Book.Genre (string) Required, 3], [Property: Book.ISBN (string) Required, 4], [Property: Book.LoanedQuantity (int) Required, 5], [Property: Book.NumberOfCopies (int) Required, 6], [Property: Book.NumberOfPages (int) Required, 7], [Property: Book.Publisher (string) Required, 8], [Property: Book.ReleaseYear (int) Required, 9], [Property: Book.Status (BookStatus) Required, 10], [Property: Book.Title (string) Required, 11], [Property: Book.Version (byte[]) Concurrency BeforeSave:Ignore AfterSave:Ignore ValueGenerated.OnAddOrUpdate, 12] }
+        SELECT b.Id, b.CreatedBy, b.CreatedOn, b.Genre, b.ISBN, b.LoanedQuantity, b.NumberOfCopies, b.NumberOfPages, b.Publisher, b.ReleaseYear, b.Status, b.Title, b.Version
+        FROM Books AS b), 
+    null, 
+    Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, Book>, 
+    BookLibraryCleanArchitecture.Infrastructure.Persistence.ApplicationDbContext, 
+    False, 
+    False, 
+    True
+)'
+192.168.1.241|2025/05/02 01:04:21.961|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Creating DbConnection.
+192.168.1.241|2025/05/02 01:04:22.006|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Created DbConnection. (45ms).
+192.168.1.241|2025/05/02 01:04:22.053|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Opening connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:04:22.101|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Opened connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:04:22.155|Debug|Microsoft.EntityFrameworkCore.Database.Command|Creating DbCommand for 'ExecuteReader'.
+192.168.1.241|2025/05/02 01:04:22.200|Debug|Microsoft.EntityFrameworkCore.Database.Command|Created DbCommand for 'ExecuteReader' (44ms).
+192.168.1.241|2025/05/02 01:04:22.246|Debug|Microsoft.EntityFrameworkCore.Database.Command|Initialized DbCommand for 'ExecuteReader' (90ms).
+192.168.1.241|2025/05/02 01:04:22.293|Debug|Microsoft.EntityFrameworkCore.Database.Command|Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [b].[Id], [b].[CreatedBy], [b].[CreatedOn], [b].[Genre], [b].[ISBN], [b].[LoanedQuantity], [b].[NumberOfCopies], [b].[NumberOfPages], [b].[Publisher], [b].[ReleaseYear], [b].[Status], [b].[Title], [b].[Version]
+FROM [Books] AS [b]
+192.168.1.241|2025/05/02 01:04:22.343|Info|Microsoft.EntityFrameworkCore.Database.Command|Executed DbCommand (51ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [b].[Id], [b].[CreatedBy], [b].[CreatedOn], [b].[Genre], [b].[ISBN], [b].[LoanedQuantity], [b].[NumberOfCopies], [b].[NumberOfPages], [b].[Publisher], [b].[ReleaseYear], [b].[Status], [b].[Title], [b].[Version]
+FROM [Books] AS [b]
+192.168.1.241|2025/05/02 01:04:22.393|Debug|Microsoft.EntityFrameworkCore.Database.Command|Closing data reader to 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:04:22.439|Debug|Microsoft.EntityFrameworkCore.Database.Command|A data reader for 'BookLibraryCleanDB' on server '.\SQLEXPRESS' is being disposed after spending 50ms reading results.
+192.168.1.241|2025/05/02 01:04:22.485|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Closing connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:04:22.532|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Closed connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS' (46ms).
+192.168.1.241|2025/05/02 01:04:23.355|Info|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Executed action method BookLibraryCleanArchitecture.Server.Controllers.BooksController.GetBySearchCriteriaAsync (BookLibraryCleanArchitecture.Server), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 1554.7936ms.
+192.168.1.241|2025/05/02 01:04:23.411|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.DefaultOutputFormatterSelector|List of registered output formatters, in the following order: Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter
+192.168.1.241|2025/05/02 01:04:23.465|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.DefaultOutputFormatterSelector|No information found on request to perform content negotiation.
+192.168.1.241|2025/05/02 01:04:23.516|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.DefaultOutputFormatterSelector|Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+192.168.1.241|2025/05/02 01:04:23.571|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.DefaultOutputFormatterSelector|Attempting to select the first formatter in the output formatters list which can write the result.
+192.168.1.241|2025/05/02 01:04:23.622|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.DefaultOutputFormatterSelector|Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+192.168.1.241|2025/05/02 01:04:23.674|Info|Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor|Executing OkObjectResult, writing value of type '<>f__AnonymousType1`2[[System.Collections.Generic.List`1[[BookLibraryCleanArchitecture.Application.Entities.DataTransferObjects.BookDto, BookLibraryCleanArchitecture.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e],[System.Int32, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+192.168.1.241|2025/05/02 01:04:23.744|Info|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Executed action BookLibraryCleanArchitecture.Server.Controllers.BooksController.GetBySearchCriteriaAsync (BookLibraryCleanArchitecture.Server) in 3899.417ms
+192.168.1.241|2025/05/02 01:04:23.801|Info|Microsoft.AspNetCore.Routing.EndpointMiddleware|Executed endpoint 'BookLibraryCleanArchitecture.Server.Controllers.BooksController.GetBySearchCriteriaAsync (BookLibraryCleanArchitecture.Server)'
+192.168.1.241|2025/05/02 01:04:23.863|Debug|Microsoft.EntityFrameworkCore.Infrastructure|'ApplicationDbContext' disposed.
+192.168.1.241|2025/05/02 01:04:23.921|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Disposing connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:04:23.986|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Disposed connection to database '' on server '' (64ms).
+192.168.1.241|2025/05/02 01:04:24.041|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request finished HTTP/2 GET https://localhost:7234/books/getBySearchCriteriaAsync?pageIndex=0&pageSize=10&sortColumn=title&sortDirection=asc&filters%5Btitle%5D=&filters%5BreleaseYear%5D=&filters%5Bgenre%5D=&filters%5Bstatus%5D= - 200 - application/json;+charset=utf-8 5348.8569ms
+192.168.1.241|2025/05/02 01:04:25.490|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request starting HTTP/2 OPTIONS https://localhost:7234/Users/getUsersAsync - - -
+192.168.1.241|2025/05/02 01:04:25.546|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|1 candidate(s) found for the request path '/Users/getUsersAsync'
+192.168.1.241|2025/05/02 01:04:25.609|Debug|Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware|Request matched endpoint '405 HTTP Method Not Supported'
+192.168.1.241|2025/05/02 01:04:25.674|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|Static files was skipped as the request already matched an endpoint.
+192.168.1.241|2025/05/02 01:04:25.734|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|Static files was skipped as the request already matched an endpoint.
+192.168.1.241|2025/05/02 01:04:25.792|Debug|Microsoft.AspNetCore.Cors.Infrastructure.CorsService|The request has an origin header: 'https://localhost:1347'.
+192.168.1.241|2025/05/02 01:04:25.843|Info|Microsoft.AspNetCore.Cors.Infrastructure.CorsService|CORS policy execution successful.
+192.168.1.241|2025/05/02 01:04:25.900|Debug|Microsoft.AspNetCore.Cors.Infrastructure.CorsService|The request is a preflight request.
+192.168.1.241|2025/05/02 01:04:25.954|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request finished HTTP/2 OPTIONS https://localhost:7234/Users/getUsersAsync - 204 - - 463.8558ms
+192.168.1.241|2025/05/02 01:04:25.954|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request starting HTTP/2 GET https://localhost:7234/Users/getUsersAsync - - -
+192.168.1.241|2025/05/02 01:04:26.067|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|2 candidate(s) found for the request path '/Users/getUsersAsync'
+192.168.1.241|2025/05/02 01:04:26.122|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|Endpoint 'BookLibraryCleanArchitecture.Server.Controllers.UsersController.GetAllAsync (BookLibraryCleanArchitecture.Server)' with route pattern 'Users/getUsersAsync' is valid for the request path '/Users/getUsersAsync'
+192.168.1.241|2025/05/02 01:04:26.173|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|Endpoint 'Fallback {*path:nonfile}' with route pattern '{*path:nonfile}' is valid for the request path '/Users/getUsersAsync'
+192.168.1.241|2025/05/02 01:04:26.225|Debug|Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware|Request matched endpoint 'BookLibraryCleanArchitecture.Server.Controllers.UsersController.GetAllAsync (BookLibraryCleanArchitecture.Server)'
+192.168.1.241|2025/05/02 01:04:26.284|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|Static files was skipped as the request already matched an endpoint.
+192.168.1.241|2025/05/02 01:04:26.333|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|Static files was skipped as the request already matched an endpoint.
+192.168.1.241|2025/05/02 01:04:26.385|Debug|Microsoft.AspNetCore.Cors.Infrastructure.CorsService|The request has an origin header: 'https://localhost:1347'.
+192.168.1.241|2025/05/02 01:04:26.431|Info|Microsoft.AspNetCore.Cors.Infrastructure.CorsService|CORS policy execution successful.
+192.168.1.241|2025/05/02 01:04:26.479|Debug|Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler|Successfully validated the token.
+192.168.1.241|2025/05/02 01:04:26.527|Debug|Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler|AuthenticationScheme: Bearer was successfully authenticated.
+192.168.1.241|2025/05/02 01:04:26.579|Debug|Microsoft.AspNetCore.Authorization.DefaultAuthorizationService|Authorization was successful.
+192.168.1.241|2025/05/02 01:04:26.627|Info|Microsoft.AspNetCore.Routing.EndpointMiddleware|Executing endpoint 'BookLibraryCleanArchitecture.Server.Controllers.UsersController.GetAllAsync (BookLibraryCleanArchitecture.Server)'
+192.168.1.241|2025/05/02 01:04:26.679|Info|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Route matched with {action = "GetAll", controller = "Users"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAsync() on controller BookLibraryCleanArchitecture.Server.Controllers.UsersController (BookLibraryCleanArchitecture.Server).
+192.168.1.241|2025/05/02 01:04:26.732|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Execution plan of authorization filters (in the following order): None
+192.168.1.241|2025/05/02 01:04:26.781|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Execution plan of resource filters (in the following order): None
+192.168.1.241|2025/05/02 01:04:26.828|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Execution plan of action filters (in the following order): Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000), Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)
+192.168.1.241|2025/05/02 01:04:26.876|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Execution plan of exception filters (in the following order): None
+192.168.1.241|2025/05/02 01:04:26.923|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Execution plan of result filters (in the following order): Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)
+192.168.1.241|2025/05/02 01:04:26.971|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Executing controller factory for controller BookLibraryCleanArchitecture.Server.Controllers.UsersController (BookLibraryCleanArchitecture.Server)
+192.168.1.241|2025/05/02 01:04:27.017|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Executed controller factory for controller BookLibraryCleanArchitecture.Server.Controllers.UsersController (BookLibraryCleanArchitecture.Server)
+192.168.1.241|2025/05/02 01:04:27.085|Info|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Executing action method BookLibraryCleanArchitecture.Server.Controllers.UsersController.GetAllAsync (BookLibraryCleanArchitecture.Server) - Validation state: Valid
+192.168.1.241|2025/05/02 01:04:28.657|Debug|BookLibraryCleanArchitecture.Server.Controllers.UsersController|Start:UsersController-GetAllAsync
+192.168.1.241|2025/05/02 01:04:28.728|Debug|Microsoft.EntityFrameworkCore.Infrastructure|Entity Framework Core 8.0.13 initialized 'ApplicationDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.13' with options: MigrationsAssembly=BookLibraryCleanArchitecture.Infrastructure 
+192.168.1.241|2025/05/02 01:04:28.792|Debug|Microsoft.EntityFrameworkCore.Query|Compiling query expression: 
+'DbSet<ApplicationUser>()
+    .AsNoTracking()
+    .Select(u => new UserDto{ 
+        Id = u.Id, 
+        Name = string.Format(
+            format: "{0} {1}", 
+            arg0: u.FirstName, 
+            arg1: u.LastName), 
+        UserName = u.UserName, 
+        Email = u.Email, 
+        PhoneNumber = u.PhoneNumber, 
+        Address = u.Address 
+    }
+    )'
+192.168.1.241|2025/05/02 01:04:28.864|Debug|Microsoft.EntityFrameworkCore.Query|Generated query execution expression: 
+'queryContext => new SingleQueryingEnumerable<UserDto>(
+    (RelationalQueryContext)queryContext, 
+    RelationalCommandCache.QueryExpression(
+        Client Projections:
+            0 -> 0
+            1 -> 1
+            2 -> 2
+            3 -> 3
+            4 -> 4
+            5 -> 5
+            6 -> 6
+        SELECT a.Id, a.FirstName, a.LastName, a.UserName, a.Email, a.PhoneNumber, a.Address
+        FROM AspNetUsers AS a), 
+    null, 
+    Func<QueryContext, DbDataReader, ResultContext, SingleQueryResultCoordinator, UserDto>, 
+    BookLibraryCleanArchitecture.Infrastructure.Persistence.ApplicationDbContext, 
+    False, 
+    False, 
+    True
+)'
+192.168.1.241|2025/05/02 01:04:28.923|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Creating DbConnection.
+192.168.1.241|2025/05/02 01:04:28.970|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Created DbConnection. (47ms).
+192.168.1.241|2025/05/02 01:04:29.024|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Opening connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:04:29.073|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Opened connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:04:29.133|Debug|Microsoft.EntityFrameworkCore.Database.Command|Creating DbCommand for 'ExecuteReader'.
+192.168.1.241|2025/05/02 01:04:29.186|Debug|Microsoft.EntityFrameworkCore.Database.Command|Created DbCommand for 'ExecuteReader' (52ms).
+192.168.1.241|2025/05/02 01:04:29.241|Debug|Microsoft.EntityFrameworkCore.Database.Command|Initialized DbCommand for 'ExecuteReader' (107ms).
+192.168.1.241|2025/05/02 01:04:29.300|Debug|Microsoft.EntityFrameworkCore.Database.Command|Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[FirstName], [a].[LastName], [a].[UserName], [a].[Email], [a].[PhoneNumber], [a].[Address]
+FROM [AspNetUsers] AS [a]
+192.168.1.241|2025/05/02 01:04:29.358|Info|Microsoft.EntityFrameworkCore.Database.Command|Executed DbCommand (59ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[FirstName], [a].[LastName], [a].[UserName], [a].[Email], [a].[PhoneNumber], [a].[Address]
+FROM [AspNetUsers] AS [a]
+192.168.1.241|2025/05/02 01:04:29.410|Debug|Microsoft.EntityFrameworkCore.Database.Command|Closing data reader to 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:04:29.460|Debug|Microsoft.EntityFrameworkCore.Database.Command|A data reader for 'BookLibraryCleanDB' on server '.\SQLEXPRESS' is being disposed after spending 50ms reading results.
+192.168.1.241|2025/05/02 01:04:29.517|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Closing connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:04:29.564|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Closed connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS' (47ms).
+192.168.1.241|2025/05/02 01:04:29.610|Debug|BookLibraryCleanArchitecture.Server.Controllers.UsersController|End UsersController-GetAllAsync
+192.168.1.241|2025/05/02 01:04:29.656|Info|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Executed action method BookLibraryCleanArchitecture.Server.Controllers.UsersController.GetAllAsync (BookLibraryCleanArchitecture.Server), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 2517.8006ms.
+192.168.1.241|2025/05/02 01:04:29.715|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.DefaultOutputFormatterSelector|List of registered output formatters, in the following order: Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter
+192.168.1.241|2025/05/02 01:04:29.766|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.DefaultOutputFormatterSelector|No information found on request to perform content negotiation.
+192.168.1.241|2025/05/02 01:04:29.813|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.DefaultOutputFormatterSelector|Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+192.168.1.241|2025/05/02 01:04:29.860|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.DefaultOutputFormatterSelector|Attempting to select the first formatter in the output formatters list which can write the result.
+192.168.1.241|2025/05/02 01:04:29.905|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.DefaultOutputFormatterSelector|Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+192.168.1.241|2025/05/02 01:04:29.951|Info|Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor|Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[BookLibraryCleanArchitecture.Application.Entities.DataTransferObjects.UserDto, BookLibraryCleanArchitecture.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+192.168.1.241|2025/05/02 01:04:30.003|Info|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Executed action BookLibraryCleanArchitecture.Server.Controllers.UsersController.GetAllAsync (BookLibraryCleanArchitecture.Server) in 3033.3004ms
+192.168.1.241|2025/05/02 01:04:30.068|Info|Microsoft.AspNetCore.Routing.EndpointMiddleware|Executed endpoint 'BookLibraryCleanArchitecture.Server.Controllers.UsersController.GetAllAsync (BookLibraryCleanArchitecture.Server)'
+192.168.1.241|2025/05/02 01:04:30.141|Debug|Microsoft.EntityFrameworkCore.Infrastructure|'ApplicationDbContext' disposed.
+192.168.1.241|2025/05/02 01:04:30.194|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Disposing connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:04:30.251|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Disposed connection to database '' on server '' (57ms).
+192.168.1.241|2025/05/02 01:04:30.306|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request finished HTTP/2 GET https://localhost:7234/Users/getUsersAsync - 200 - application/json;+charset=utf-8 4349.6549ms
+192.168.1.241|2025/05/02 01:05:06.741|Debug|Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets|Connection id "0HNC8VG8GE0B8" received FIN.
+192.168.1.241|2025/05/02 01:05:06.806|Debug|Microsoft.AspNetCore.Server.Kestrel.Http2|Connection id "0HNC8VG8GE0B8" is closed. The last processed stream ID was 13.
+192.168.1.241|2025/05/02 01:05:06.806|Debug|Microsoft.AspNetCore.Server.Kestrel.Http2|The connection queue processing loop for 0HNC8VG8GE0B8 completed.
+192.168.1.241|2025/05/02 01:05:06.858|Debug|Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets|Connection id "0HNC8VG8GE0B8" sending FIN because: "The Socket transport's send loop completed gracefully."
+192.168.1.241|2025/05/02 01:05:06.978|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNC8VG8GE0B8" stopped.
+192.168.1.241|2025/05/02 01:07:26.292|Debug|Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets|Connection id "0HNC8VG8GE0B7" received FIN.
+192.168.1.241|2025/05/02 01:07:26.348|Debug|Microsoft.AspNetCore.Server.Kestrel.Http2|Connection id "0HNC8VG8GE0B7" is closed. The last processed stream ID was 0.
+192.168.1.241|2025/05/02 01:07:26.348|Debug|Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets|Connection id "0HNC8VG8GE0B7" sending FIN because: "The Socket transport's send loop completed gracefully."
+192.168.1.241|2025/05/02 01:07:26.468|Debug|Microsoft.AspNetCore.Server.Kestrel.Http2|The connection queue processing loop for 0HNC8VG8GE0B7 completed.
+192.168.1.241|2025/05/02 01:07:26.522|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNC8VG8GE0B7" stopped.
+192.168.1.241|2025/05/02 01:07:27.862|Debug|Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets|Connection id "0HNC8VG8GE0B6" received FIN.
+192.168.1.241|2025/05/02 01:07:27.924|Debug|Microsoft.AspNetCore.Server.Kestrel.Http2|Connection id "0HNC8VG8GE0B6" is closed. The last processed stream ID was 7.
+192.168.1.241|2025/05/02 01:07:27.924|Debug|Microsoft.AspNetCore.Server.Kestrel.Http2|The connection queue processing loop for 0HNC8VG8GE0B6 completed.
+192.168.1.241|2025/05/02 01:07:27.974|Debug|Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets|Connection id "0HNC8VG8GE0B6" sending FIN because: "The Socket transport's send loop completed gracefully."
+192.168.1.241|2025/05/02 01:07:28.070|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNC8VG8GE0B6" stopped.
+192.168.1.241|2025/05/02 01:08:49.865|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNC8VG8GE0B9" accepted.
+192.168.1.241|2025/05/02 01:08:49.936|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNC8VG8GE0B9" started.
+192.168.1.241|2025/05/02 01:08:50.010|Debug|Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware|Connection 0HNC8VG8GE0B9 established using the following protocol: Tls12
+192.168.1.241|2025/05/02 01:08:50.071|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request starting HTTP/2 OPTIONS https://localhost:7234/Users/getUsersAsync - - -
+192.168.1.241|2025/05/02 01:08:50.121|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|1 candidate(s) found for the request path '/Users/getUsersAsync'
+192.168.1.241|2025/05/02 01:08:50.169|Debug|Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware|Request matched endpoint '405 HTTP Method Not Supported'
+192.168.1.241|2025/05/02 01:08:50.214|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|Static files was skipped as the request already matched an endpoint.
+192.168.1.241|2025/05/02 01:08:50.257|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|Static files was skipped as the request already matched an endpoint.
+192.168.1.241|2025/05/02 01:08:50.302|Debug|Microsoft.AspNetCore.Cors.Infrastructure.CorsService|The request has an origin header: 'https://localhost:1347'.
+192.168.1.241|2025/05/02 01:08:50.347|Info|Microsoft.AspNetCore.Cors.Infrastructure.CorsService|CORS policy execution successful.
+192.168.1.241|2025/05/02 01:08:50.391|Debug|Microsoft.AspNetCore.Cors.Infrastructure.CorsService|The request is a preflight request.
+192.168.1.241|2025/05/02 01:08:50.434|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request finished HTTP/2 OPTIONS https://localhost:7234/Users/getUsersAsync - 204 - - 361.8906ms
+192.168.1.241|2025/05/02 01:08:50.434|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request starting HTTP/2 GET https://localhost:7234/Users/getUsersAsync - - -
+192.168.1.241|2025/05/02 01:08:50.526|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|2 candidate(s) found for the request path '/Users/getUsersAsync'
+192.168.1.241|2025/05/02 01:08:50.569|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|Endpoint 'BookLibraryCleanArchitecture.Server.Controllers.UsersController.GetAllAsync (BookLibraryCleanArchitecture.Server)' with route pattern 'Users/getUsersAsync' is valid for the request path '/Users/getUsersAsync'
+192.168.1.241|2025/05/02 01:08:50.614|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|Endpoint 'Fallback {*path:nonfile}' with route pattern '{*path:nonfile}' is valid for the request path '/Users/getUsersAsync'
+192.168.1.241|2025/05/02 01:08:50.658|Debug|Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware|Request matched endpoint 'BookLibraryCleanArchitecture.Server.Controllers.UsersController.GetAllAsync (BookLibraryCleanArchitecture.Server)'
+192.168.1.241|2025/05/02 01:08:50.702|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|Static files was skipped as the request already matched an endpoint.
+192.168.1.241|2025/05/02 01:08:50.749|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|Static files was skipped as the request already matched an endpoint.
+192.168.1.241|2025/05/02 01:08:50.796|Debug|Microsoft.AspNetCore.Cors.Infrastructure.CorsService|The request has an origin header: 'https://localhost:1347'.
+192.168.1.241|2025/05/02 01:08:50.840|Info|Microsoft.AspNetCore.Cors.Infrastructure.CorsService|CORS policy execution successful.
+192.168.1.241|2025/05/02 01:08:50.884|Debug|Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler|Successfully validated the token.
+192.168.1.241|2025/05/02 01:08:50.928|Debug|Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler|AuthenticationScheme: Bearer was successfully authenticated.
+192.168.1.241|2025/05/02 01:08:50.975|Debug|Microsoft.AspNetCore.Authorization.DefaultAuthorizationService|Authorization was successful.
+192.168.1.241|2025/05/02 01:08:51.019|Info|Microsoft.AspNetCore.Routing.EndpointMiddleware|Executing endpoint 'BookLibraryCleanArchitecture.Server.Controllers.UsersController.GetAllAsync (BookLibraryCleanArchitecture.Server)'
+192.168.1.241|2025/05/02 01:08:51.064|Info|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Route matched with {action = "GetAll", controller = "Users"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAsync() on controller BookLibraryCleanArchitecture.Server.Controllers.UsersController (BookLibraryCleanArchitecture.Server).
+192.168.1.241|2025/05/02 01:08:51.111|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Execution plan of authorization filters (in the following order): None
+192.168.1.241|2025/05/02 01:08:51.155|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Execution plan of resource filters (in the following order): None
+192.168.1.241|2025/05/02 01:08:51.201|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Execution plan of action filters (in the following order): Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000), Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)
+192.168.1.241|2025/05/02 01:08:51.245|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Execution plan of exception filters (in the following order): None
+192.168.1.241|2025/05/02 01:08:51.290|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Execution plan of result filters (in the following order): Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)
+192.168.1.241|2025/05/02 01:08:51.337|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Executing controller factory for controller BookLibraryCleanArchitecture.Server.Controllers.UsersController (BookLibraryCleanArchitecture.Server)
+192.168.1.241|2025/05/02 01:08:51.387|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Executed controller factory for controller BookLibraryCleanArchitecture.Server.Controllers.UsersController (BookLibraryCleanArchitecture.Server)
+192.168.1.241|2025/05/02 01:08:51.449|Info|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Executing action method BookLibraryCleanArchitecture.Server.Controllers.UsersController.GetAllAsync (BookLibraryCleanArchitecture.Server) - Validation state: Valid
+192.168.1.241|2025/05/02 01:08:53.972|Debug|BookLibraryCleanArchitecture.Server.Controllers.UsersController|Start:UsersController-GetAllAsync
+192.168.1.241|2025/05/02 01:08:54.028|Debug|Microsoft.EntityFrameworkCore.Infrastructure|Entity Framework Core 8.0.13 initialized 'ApplicationDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.13' with options: MigrationsAssembly=BookLibraryCleanArchitecture.Infrastructure 
+192.168.1.241|2025/05/02 01:08:54.079|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Creating DbConnection.
+192.168.1.241|2025/05/02 01:08:54.135|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Created DbConnection. (56ms).
+192.168.1.241|2025/05/02 01:08:54.197|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Opening connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:08:54.266|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Opened connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:08:54.335|Debug|Microsoft.EntityFrameworkCore.Database.Command|Creating DbCommand for 'ExecuteReader'.
+192.168.1.241|2025/05/02 01:08:54.388|Debug|Microsoft.EntityFrameworkCore.Database.Command|Created DbCommand for 'ExecuteReader' (52ms).
+192.168.1.241|2025/05/02 01:08:54.439|Debug|Microsoft.EntityFrameworkCore.Database.Command|Initialized DbCommand for 'ExecuteReader' (104ms).
+192.168.1.241|2025/05/02 01:08:54.498|Debug|Microsoft.EntityFrameworkCore.Database.Command|Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[FirstName], [a].[LastName], [a].[UserName], [a].[Email], [a].[PhoneNumber], [a].[Address]
+FROM [AspNetUsers] AS [a]
+192.168.1.241|2025/05/02 01:08:54.561|Info|Microsoft.EntityFrameworkCore.Database.Command|Executed DbCommand (63ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[FirstName], [a].[LastName], [a].[UserName], [a].[Email], [a].[PhoneNumber], [a].[Address]
+FROM [AspNetUsers] AS [a]
+192.168.1.241|2025/05/02 01:08:54.624|Debug|Microsoft.EntityFrameworkCore.Database.Command|Closing data reader to 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:08:54.685|Debug|Microsoft.EntityFrameworkCore.Database.Command|A data reader for 'BookLibraryCleanDB' on server '.\SQLEXPRESS' is being disposed after spending 61ms reading results.
+192.168.1.241|2025/05/02 01:08:54.742|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Closing connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:08:54.788|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Closed connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS' (45ms).
+192.168.1.241|2025/05/02 01:08:54.835|Debug|BookLibraryCleanArchitecture.Server.Controllers.UsersController|End UsersController-GetAllAsync
+192.168.1.241|2025/05/02 01:08:54.887|Info|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Executed action method BookLibraryCleanArchitecture.Server.Controllers.UsersController.GetAllAsync (BookLibraryCleanArchitecture.Server), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 3390.3043ms.
+192.168.1.241|2025/05/02 01:08:54.940|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.DefaultOutputFormatterSelector|List of registered output formatters, in the following order: Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter
+192.168.1.241|2025/05/02 01:08:55.001|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.DefaultOutputFormatterSelector|No information found on request to perform content negotiation.
+192.168.1.241|2025/05/02 01:08:55.073|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.DefaultOutputFormatterSelector|Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+192.168.1.241|2025/05/02 01:08:55.126|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.DefaultOutputFormatterSelector|Attempting to select the first formatter in the output formatters list which can write the result.
+192.168.1.241|2025/05/02 01:08:55.175|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.DefaultOutputFormatterSelector|Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+192.168.1.241|2025/05/02 01:08:55.221|Info|Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor|Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[BookLibraryCleanArchitecture.Application.Entities.DataTransferObjects.UserDto, BookLibraryCleanArchitecture.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+192.168.1.241|2025/05/02 01:08:55.268|Info|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Executed action BookLibraryCleanArchitecture.Server.Controllers.UsersController.GetAllAsync (BookLibraryCleanArchitecture.Server) in 3932.0578ms
+192.168.1.241|2025/05/02 01:08:55.316|Info|Microsoft.AspNetCore.Routing.EndpointMiddleware|Executed endpoint 'BookLibraryCleanArchitecture.Server.Controllers.UsersController.GetAllAsync (BookLibraryCleanArchitecture.Server)'
+192.168.1.241|2025/05/02 01:08:55.362|Debug|Microsoft.EntityFrameworkCore.Infrastructure|'ApplicationDbContext' disposed.
+192.168.1.241|2025/05/02 01:08:55.426|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Disposing connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:08:55.485|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Disposed connection to database '' on server '' (59ms).
+192.168.1.241|2025/05/02 01:08:55.542|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request finished HTTP/2 GET https://localhost:7234/Users/getUsersAsync - 200 - application/json;+charset=utf-8 5105.3889ms
+192.168.1.241|2025/05/02 01:09:05.142|Debug|Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets|Connection id "0HNC8VG8GE0B9" received FIN.
+192.168.1.241|2025/05/02 01:09:05.198|Debug|Microsoft.AspNetCore.Server.Kestrel.Http2|Connection id "0HNC8VG8GE0B9" is closed. The last processed stream ID was 3.
+192.168.1.241|2025/05/02 01:09:05.198|Debug|Microsoft.AspNetCore.Server.Kestrel.Http2|The connection queue processing loop for 0HNC8VG8GE0B9 completed.
+192.168.1.241|2025/05/02 01:09:05.251|Debug|Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets|Connection id "0HNC8VG8GE0B9" sending FIN because: "The Socket transport's send loop completed gracefully."
+192.168.1.241|2025/05/02 01:09:05.360|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNC8VG8GE0B9" stopped.
+192.168.1.241|2025/05/02 01:09:14.692|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNC8VG8GE0BA" accepted.
+192.168.1.241|2025/05/02 01:09:14.786|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNC8VG8GE0BA" started.
+192.168.1.241|2025/05/02 01:09:14.873|Debug|Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware|Connection 0HNC8VG8GE0BA established using the following protocol: Tls12
+192.168.1.241|2025/05/02 01:09:14.951|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request starting HTTP/2 OPTIONS https://localhost:7234/Users/getUsersAsync - - -
+192.168.1.241|2025/05/02 01:09:15.021|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|1 candidate(s) found for the request path '/Users/getUsersAsync'
+192.168.1.241|2025/05/02 01:09:15.089|Debug|Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware|Request matched endpoint '405 HTTP Method Not Supported'
+192.168.1.241|2025/05/02 01:09:15.158|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|Static files was skipped as the request already matched an endpoint.
+192.168.1.241|2025/05/02 01:09:15.222|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|Static files was skipped as the request already matched an endpoint.
+192.168.1.241|2025/05/02 01:09:15.288|Debug|Microsoft.AspNetCore.Cors.Infrastructure.CorsService|The request has an origin header: 'https://localhost:1347'.
+192.168.1.241|2025/05/02 01:09:15.347|Info|Microsoft.AspNetCore.Cors.Infrastructure.CorsService|CORS policy execution successful.
+192.168.1.241|2025/05/02 01:09:15.403|Debug|Microsoft.AspNetCore.Cors.Infrastructure.CorsService|The request is a preflight request.
+192.168.1.241|2025/05/02 01:09:15.457|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request finished HTTP/2 OPTIONS https://localhost:7234/Users/getUsersAsync - 204 - - 504.8757ms
+192.168.1.241|2025/05/02 01:09:15.459|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request starting HTTP/2 GET https://localhost:7234/Users/getUsersAsync - - -
+192.168.1.241|2025/05/02 01:09:15.582|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|2 candidate(s) found for the request path '/Users/getUsersAsync'
+192.168.1.241|2025/05/02 01:09:15.642|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|Endpoint 'BookLibraryCleanArchitecture.Server.Controllers.UsersController.GetAllAsync (BookLibraryCleanArchitecture.Server)' with route pattern 'Users/getUsersAsync' is valid for the request path '/Users/getUsersAsync'
+192.168.1.241|2025/05/02 01:09:15.702|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|Endpoint 'Fallback {*path:nonfile}' with route pattern '{*path:nonfile}' is valid for the request path '/Users/getUsersAsync'
+192.168.1.241|2025/05/02 01:09:15.763|Debug|Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware|Request matched endpoint 'BookLibraryCleanArchitecture.Server.Controllers.UsersController.GetAllAsync (BookLibraryCleanArchitecture.Server)'
+192.168.1.241|2025/05/02 01:09:15.820|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|Static files was skipped as the request already matched an endpoint.
+192.168.1.241|2025/05/02 01:09:15.871|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|Static files was skipped as the request already matched an endpoint.
+192.168.1.241|2025/05/02 01:09:15.925|Debug|Microsoft.AspNetCore.Cors.Infrastructure.CorsService|The request has an origin header: 'https://localhost:1347'.
+192.168.1.241|2025/05/02 01:09:15.982|Info|Microsoft.AspNetCore.Cors.Infrastructure.CorsService|CORS policy execution successful.
+192.168.1.241|2025/05/02 01:09:16.047|Debug|Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler|Successfully validated the token.
+192.168.1.241|2025/05/02 01:09:16.113|Debug|Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler|AuthenticationScheme: Bearer was successfully authenticated.
+192.168.1.241|2025/05/02 01:09:16.179|Debug|Microsoft.AspNetCore.Authorization.DefaultAuthorizationService|Authorization was successful.
+192.168.1.241|2025/05/02 01:09:16.235|Info|Microsoft.AspNetCore.Routing.EndpointMiddleware|Executing endpoint 'BookLibraryCleanArchitecture.Server.Controllers.UsersController.GetAllAsync (BookLibraryCleanArchitecture.Server)'
+192.168.1.241|2025/05/02 01:09:16.293|Info|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Route matched with {action = "GetAll", controller = "Users"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllAsync() on controller BookLibraryCleanArchitecture.Server.Controllers.UsersController (BookLibraryCleanArchitecture.Server).
+192.168.1.241|2025/05/02 01:09:16.349|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Execution plan of authorization filters (in the following order): None
+192.168.1.241|2025/05/02 01:09:16.400|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Execution plan of resource filters (in the following order): None
+192.168.1.241|2025/05/02 01:09:16.455|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Execution plan of action filters (in the following order): Microsoft.AspNetCore.Mvc.ModelBinding.UnsupportedContentTypeFilter (Order: -3000), Microsoft.AspNetCore.Mvc.Infrastructure.ModelStateInvalidFilter (Order: -2000)
+192.168.1.241|2025/05/02 01:09:16.506|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Execution plan of exception filters (in the following order): None
+192.168.1.241|2025/05/02 01:09:16.556|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Execution plan of result filters (in the following order): Microsoft.AspNetCore.Mvc.Infrastructure.ClientErrorResultFilter (Order: -2000)
+192.168.1.241|2025/05/02 01:09:16.607|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Executing controller factory for controller BookLibraryCleanArchitecture.Server.Controllers.UsersController (BookLibraryCleanArchitecture.Server)
+192.168.1.241|2025/05/02 01:09:16.654|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Executed controller factory for controller BookLibraryCleanArchitecture.Server.Controllers.UsersController (BookLibraryCleanArchitecture.Server)
+192.168.1.241|2025/05/02 01:09:16.730|Info|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Executing action method BookLibraryCleanArchitecture.Server.Controllers.UsersController.GetAllAsync (BookLibraryCleanArchitecture.Server) - Validation state: Valid
+192.168.1.241|2025/05/02 01:09:16.782|Debug|BookLibraryCleanArchitecture.Server.Controllers.UsersController|Start:UsersController-GetAllAsync
+192.168.1.241|2025/05/02 01:09:16.837|Debug|Microsoft.EntityFrameworkCore.Infrastructure|Entity Framework Core 8.0.13 initialized 'ApplicationDbContext' using provider 'Microsoft.EntityFrameworkCore.SqlServer:8.0.13' with options: MigrationsAssembly=BookLibraryCleanArchitecture.Infrastructure 
+192.168.1.241|2025/05/02 01:09:16.890|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Creating DbConnection.
+192.168.1.241|2025/05/02 01:09:16.942|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Created DbConnection. (52ms).
+192.168.1.241|2025/05/02 01:09:16.993|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Opening connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:09:17.043|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Opened connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:09:17.093|Debug|Microsoft.EntityFrameworkCore.Database.Command|Creating DbCommand for 'ExecuteReader'.
+192.168.1.241|2025/05/02 01:09:17.146|Debug|Microsoft.EntityFrameworkCore.Database.Command|Created DbCommand for 'ExecuteReader' (53ms).
+192.168.1.241|2025/05/02 01:09:17.196|Debug|Microsoft.EntityFrameworkCore.Database.Command|Initialized DbCommand for 'ExecuteReader' (103ms).
+192.168.1.241|2025/05/02 01:09:17.247|Debug|Microsoft.EntityFrameworkCore.Database.Command|Executing DbCommand [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[FirstName], [a].[LastName], [a].[UserName], [a].[Email], [a].[PhoneNumber], [a].[Address]
+FROM [AspNetUsers] AS [a]
+192.168.1.241|2025/05/02 01:09:17.310|Info|Microsoft.EntityFrameworkCore.Database.Command|Executed DbCommand (63ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+SELECT [a].[Id], [a].[FirstName], [a].[LastName], [a].[UserName], [a].[Email], [a].[PhoneNumber], [a].[Address]
+FROM [AspNetUsers] AS [a]
+192.168.1.241|2025/05/02 01:09:17.393|Debug|Microsoft.EntityFrameworkCore.Database.Command|Closing data reader to 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:09:17.466|Debug|Microsoft.EntityFrameworkCore.Database.Command|A data reader for 'BookLibraryCleanDB' on server '.\SQLEXPRESS' is being disposed after spending 73ms reading results.
+192.168.1.241|2025/05/02 01:09:17.536|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Closing connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:09:17.600|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Closed connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS' (64ms).
+192.168.1.241|2025/05/02 01:09:17.668|Debug|BookLibraryCleanArchitecture.Server.Controllers.UsersController|End UsersController-GetAllAsync
+192.168.1.241|2025/05/02 01:09:17.730|Info|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Executed action method BookLibraryCleanArchitecture.Server.Controllers.UsersController.GetAllAsync (BookLibraryCleanArchitecture.Server), returned result Microsoft.AspNetCore.Mvc.OkObjectResult in 948.0321ms.
+192.168.1.241|2025/05/02 01:09:17.789|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.DefaultOutputFormatterSelector|List of registered output formatters, in the following order: Microsoft.AspNetCore.Mvc.Formatters.HttpNoContentOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.StringOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.StreamOutputFormatter, Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter
+192.168.1.241|2025/05/02 01:09:17.867|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.DefaultOutputFormatterSelector|No information found on request to perform content negotiation.
+192.168.1.241|2025/05/02 01:09:17.933|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.DefaultOutputFormatterSelector|Attempting to select an output formatter without using a content type as no explicit content types were specified for the response.
+192.168.1.241|2025/05/02 01:09:17.992|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.DefaultOutputFormatterSelector|Attempting to select the first formatter in the output formatters list which can write the result.
+192.168.1.241|2025/05/02 01:09:18.051|Debug|Microsoft.AspNetCore.Mvc.Infrastructure.DefaultOutputFormatterSelector|Selected output formatter 'Microsoft.AspNetCore.Mvc.Formatters.SystemTextJsonOutputFormatter' and content type 'application/json' to write the response.
+192.168.1.241|2025/05/02 01:09:18.110|Info|Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor|Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[BookLibraryCleanArchitecture.Application.Entities.DataTransferObjects.UserDto, BookLibraryCleanArchitecture.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+192.168.1.241|2025/05/02 01:09:18.171|Info|Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker|Executed action BookLibraryCleanArchitecture.Server.Controllers.UsersController.GetAllAsync (BookLibraryCleanArchitecture.Server) in 1566.4103ms
+192.168.1.241|2025/05/02 01:09:18.248|Info|Microsoft.AspNetCore.Routing.EndpointMiddleware|Executed endpoint 'BookLibraryCleanArchitecture.Server.Controllers.UsersController.GetAllAsync (BookLibraryCleanArchitecture.Server)'
+192.168.1.241|2025/05/02 01:09:18.316|Debug|Microsoft.EntityFrameworkCore.Infrastructure|'ApplicationDbContext' disposed.
+192.168.1.241|2025/05/02 01:09:21.514|Debug|Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets|Connection id "0HNC8VG8GE0BA" received FIN.
+192.168.1.241|2025/05/02 01:09:36.202|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Disposing connection to database 'BookLibraryCleanDB' on server '.\SQLEXPRESS'.
+192.168.1.241|2025/05/02 01:09:41.626|Debug|Microsoft.AspNetCore.Server.Kestrel.Http2|Connection id "0HNC8VG8GE0BA" is closed. The last processed stream ID was 3.
+192.168.1.241|2025/05/02 01:09:41.685|Debug|Microsoft.EntityFrameworkCore.Database.Connection|Disposed connection to database '' on server '' (5483ms).
+192.168.1.241|2025/05/02 01:09:41.740|Debug|Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets|Connection id "0HNC8VG8GE0BA" sending FIN because: "The Socket transport's send loop completed gracefully."
+192.168.1.241|2025/05/02 01:09:41.789|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request finished HTTP/2 GET https://localhost:7234/Users/getUsersAsync - 200 - application/json;+charset=utf-8 26329.6420ms
+192.168.1.241|2025/05/02 01:09:41.892|Debug|Microsoft.AspNetCore.Server.Kestrel.Http2|The connection queue processing loop for 0HNC8VG8GE0BA completed.
+192.168.1.241|2025/05/02 01:09:41.940|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNC8VG8GE0BA" stopped.

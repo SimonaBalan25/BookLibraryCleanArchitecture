@@ -1,0 +1,12 @@
+bin*
+bin/
+obj/
+bin/Debug/net8.0*
+obj*
+.vs
+.obj
+.angular
+.vscode
+obj
+bin
+

@@ -1,0 +1,129 @@
+192.168.1.241|2025/10/13 23:51:09.243|Debug|Microsoft.AspNetCore.Mvc.ModelBinding.ModelBinderFactory|Registered model binder providers, in the following order: Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BinderTypeModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ServicesModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.BodyModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.HeaderModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FloatingPointTypeModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.EnumTypeModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DateTimeModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.SimpleTypeModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.TryParseModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CancellationTokenModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ByteArrayModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormFileModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.FormCollectionModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.KeyValuePairModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.DictionaryModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ArrayModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.CollectionModelBinderProvider, Microsoft.AspNetCore.Mvc.ModelBinding.Binders.ComplexObjectModelBinderProvider
+192.168.1.241|2025/10/13 23:51:09.524|Debug|Microsoft.Extensions.Hosting.Internal.Host|Hosting starting
+192.168.1.241|2025/10/13 23:51:09.751|Info|Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager|User profile is available. Using 'C:\Users\SBalan\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+192.168.1.241|2025/10/13 23:51:09.936|Debug|Microsoft.AspNetCore.DataProtection.Repositories.FileSystemXmlRepository|Reading data from file 'C:\Users\SBalan\AppData\Local\ASP.NET\DataProtection-Keys\key-b6ef791e-0287-41c2-9434-d018fa4a01d7.xml'.
+192.168.1.241|2025/10/13 23:51:10.124|Debug|Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager|Found key {b6ef791e-0287-41c2-9434-d018fa4a01d7}.
+192.168.1.241|2025/10/13 23:51:10.264|Debug|Microsoft.AspNetCore.DataProtection.KeyManagement.DefaultKeyResolver|Considering key {b6ef791e-0287-41c2-9434-d018fa4a01d7} with expiration date 2025-12-29 12:33:44Z as default key.
+192.168.1.241|2025/10/13 23:51:10.384|Debug|Microsoft.AspNetCore.DataProtection.TypeForwardingActivator|Forwarded activator type request from Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+192.168.1.241|2025/10/13 23:51:10.497|Debug|Microsoft.AspNetCore.DataProtection.XmlEncryption.DpapiXmlDecryptor|Decrypting secret element using Windows DPAPI.
+192.168.1.241|2025/10/13 23:51:10.641|Debug|Microsoft.AspNetCore.DataProtection.TypeForwardingActivator|Forwarded activator type request from Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Version=8.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60 to Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.ConfigurationModel.AuthenticatedEncryptorDescriptorDeserializer, Microsoft.AspNetCore.DataProtection, Culture=neutral, PublicKeyToken=adb9793829ddae60
+192.168.1.241|2025/10/13 23:51:10.753|Debug|Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.CngCbcAuthenticatedEncryptorFactory|Opening CNG algorithm 'AES' from provider '(null)' with chaining mode CBC.
+192.168.1.241|2025/10/13 23:51:10.870|Debug|Microsoft.AspNetCore.DataProtection.AuthenticatedEncryption.CngCbcAuthenticatedEncryptorFactory|Opening CNG algorithm 'SHA256' from provider '(null)' with HMAC.
+192.168.1.241|2025/10/13 23:51:10.982|Debug|Microsoft.AspNetCore.DataProtection.KeyManagement.KeyRingProvider|Using key {b6ef791e-0287-41c2-9434-d018fa4a01d7} as the default key.
+192.168.1.241|2025/10/13 23:51:11.097|Debug|Microsoft.AspNetCore.DataProtection.Internal.DataProtectionHostedService|Key ring with default key {b6ef791e-0287-41c2-9434-d018fa4a01d7} was loaded during application startup.
+192.168.1.241|2025/10/13 23:51:11.354|Debug|Microsoft.AspNetCore.Watch.BrowserRefresh.BlazorWasmHotReloadMiddleware|Middleware loaded
+192.168.1.241|2025/10/13 23:51:11.492|Debug|Microsoft.AspNetCore.Watch.BrowserRefresh.BrowserScriptMiddleware|Middleware loaded. Script /_framework/aspnetcore-browser-refresh.js (16555 B).
+192.168.1.241|2025/10/13 23:51:11.594|Debug|Microsoft.AspNetCore.Watch.BrowserRefresh.BrowserScriptMiddleware|Middleware loaded. Script /_framework/blazor-hotreload.js (799 B).
+192.168.1.241|2025/10/13 23:51:11.791|Debug|Microsoft.AspNetCore.Watch.BrowserRefresh.BrowserRefreshMiddleware|Middleware loaded: DOTNET_MODIFIABLE_ASSEMBLIES=debug, __ASPNETCORE_BROWSER_TOOLS=true
+192.168.1.241|2025/10/13 23:51:12.086|Info|Microsoft.Hosting.Lifetime|Now listening on: https://localhost:7234
+192.168.1.241|2025/10/13 23:51:12.134|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNGAJ8V6D5KC" accepted.
+192.168.1.241|2025/10/13 23:51:12.134|Debug|Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets|Connection id "0HNGAJ8V6D5KC" received FIN.
+192.168.1.241|2025/10/13 23:51:12.200|Info|Microsoft.Hosting.Lifetime|Now listening on: http://localhost:5044
+192.168.1.241|2025/10/13 23:51:12.339|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNGAJ8V6D5KC" started.
+192.168.1.241|2025/10/13 23:51:12.622|Debug|Microsoft.AspNetCore.Hosting.Diagnostics|Loaded hosting startup assembly BookLibraryCleanArchitecture.Server
+192.168.1.241|2025/10/13 23:51:12.760|Debug|Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware|Failed to authenticate HTTPS connection.
+192.168.1.241|2025/10/13 23:51:12.798|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNGAJ8V6D5KD" accepted.
+192.168.1.241|2025/10/13 23:51:12.892|Debug|Microsoft.AspNetCore.Hosting.Diagnostics|Loaded hosting startup assembly Microsoft.AspNetCore.SpaProxy
+192.168.1.241|2025/10/13 23:51:13.103|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNGAJ8V6D5KE" accepted.
+192.168.1.241|2025/10/13 23:51:13.001|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNGAJ8V6D5KC" stopped.
+192.168.1.241|2025/10/13 23:51:13.221|Debug|Microsoft.AspNetCore.Hosting.Diagnostics|Loaded hosting startup assembly Microsoft.AspNetCore.Watch.BrowserRefresh
+192.168.1.241|2025/10/13 23:51:13.437|Debug|Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets|Connection id "0HNGAJ8V6D5KC" sending FIN because: "The Socket transport's send loop completed gracefully."
+192.168.1.241|2025/10/13 23:51:13.534|Debug|Microsoft.AspNetCore.Hosting.Diagnostics|Loaded hosting startup assembly Microsoft.WebTools.BrowserLink.Net
+192.168.1.241|2025/10/13 23:51:13.103|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNGAJ8V6D5KD" started.
+192.168.1.241|2025/10/13 23:51:13.315|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNGAJ8V6D5KE" started.
+192.168.1.241|2025/10/13 23:51:13.763|Info|Microsoft.Hosting.Lifetime|Application started. Press Ctrl+C to shut down.
+192.168.1.241|2025/10/13 23:51:13.887|Debug|Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware|Connection 0HNGAJ8V6D5KD established using the following protocol: Tls13
+192.168.1.241|2025/10/13 23:51:13.969|Debug|Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware|Connection 0HNGAJ8V6D5KE established using the following protocol: Tls13
+192.168.1.241|2025/10/13 23:51:14.078|Info|Microsoft.Hosting.Lifetime|Hosting environment: Development
+192.168.1.241|2025/10/13 23:51:14.239|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request starting HTTP/2 GET https://localhost:7234/swagger - - -
+192.168.1.241|2025/10/13 23:51:14.409|Info|Microsoft.Hosting.Lifetime|Content root path: C:\Git_centricRO\RO-BookLibraryCleanArchitecture\BookLibraryCleanArchitecture.Server
+192.168.1.241|2025/10/13 23:51:14.595|Debug|Microsoft.AspNetCore.HostFiltering.HostFilteringMiddleware|Wildcard detected, all requests with hosts will be allowed.
+192.168.1.241|2025/10/13 23:51:14.673|Debug|Microsoft.Extensions.Hosting.Internal.Host|Hosting started
+192.168.1.241|2025/10/13 23:51:14.779|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|1 candidate(s) found for the request path '/swagger'
+192.168.1.241|2025/10/13 23:51:14.952|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|Endpoint 'Fallback {*path:nonfile}' with route pattern '{*path:nonfile}' is valid for the request path '/swagger'
+192.168.1.241|2025/10/13 23:51:15.042|Debug|Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware|Request matched endpoint 'Fallback {*path:nonfile}'
+192.168.1.241|2025/10/13 23:51:15.136|Debug|Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware|Matched endpoint 'Fallback {*path:nonfile}' is a fallback endpoint.
+192.168.1.241|2025/10/13 23:51:15.233|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|Static files was skipped as the request already matched an endpoint.
+192.168.1.241|2025/10/13 23:51:15.350|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request finished HTTP/2 GET https://localhost:7234/swagger - 301 0 - 1115.5340ms
+192.168.1.241|2025/10/13 23:51:15.354|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request starting HTTP/2 GET https://localhost:7234/swagger/index.html - - -
+192.168.1.241|2025/10/13 23:51:15.564|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|1 candidate(s) found for the request path '/swagger/index.html'
+192.168.1.241|2025/10/13 23:51:15.658|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|Endpoint 'Fallback {*path:nonfile}' with route pattern '{*path:nonfile}' was rejected by constraint 'path':'Microsoft.AspNetCore.Routing.Constraints.NonFileNameRouteConstraint' with value 'swagger/index.html' for the request path '/swagger/index.html'
+192.168.1.241|2025/10/13 23:51:15.748|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|Endpoint 'Fallback {*path:nonfile}' with route pattern '{*path:nonfile}' is not valid for the request path '/swagger/index.html'
+192.168.1.241|2025/10/13 23:51:15.843|Debug|Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware|Request did not match any endpoints
+192.168.1.241|2025/10/13 23:51:15.946|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|The request path /swagger/index.html does not match an existing file
+192.168.1.241|2025/10/13 23:51:16.071|Debug|Microsoft.WebTools.BrowserLink.Net.BrowserLinkMiddleware|Response markup is scheduled to include Browser Link script injection.
+192.168.1.241|2025/10/13 23:51:16.177|Debug|Microsoft.AspNetCore.Watch.BrowserRefresh.BrowserRefreshMiddleware|Response markup is scheduled to include browser refresh script injection.
+192.168.1.241|2025/10/13 23:51:16.278|Debug|Microsoft.WebTools.BrowserLink.Net.BrowserLinkMiddleware|Response markup was updated to include Browser Link script injection.
+192.168.1.241|2025/10/13 23:51:16.290|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request starting HTTP/2 GET https://localhost:7234/swagger/swagger-ui-standalone-preset.js - - -
+192.168.1.241|2025/10/13 23:51:16.290|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request starting HTTP/2 GET https://localhost:7234/_vs/browserLink - - -
+192.168.1.241|2025/10/13 23:51:16.290|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request starting HTTP/2 GET https://localhost:7234/swagger/swagger-ui-bundle.js - - -
+192.168.1.241|2025/10/13 23:51:16.479|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|1 candidate(s) found for the request path '/swagger/swagger-ui-standalone-preset.js'
+192.168.1.241|2025/10/13 23:51:16.290|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request starting HTTP/2 GET https://localhost:7234/_framework/aspnetcore-browser-refresh.js - - -
+192.168.1.241|2025/10/13 23:51:16.388|Debug|Microsoft.AspNetCore.Watch.BrowserRefresh.BrowserRefreshMiddleware|Response markup was updated to include browser refresh script injection.
+192.168.1.241|2025/10/13 23:51:16.785|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|Endpoint 'Fallback {*path:nonfile}' with route pattern '{*path:nonfile}' was rejected by constraint 'path':'Microsoft.AspNetCore.Routing.Constraints.NonFileNameRouteConstraint' with value 'swagger/swagger-ui-standalone-preset.js' for the request path '/swagger/swagger-ui-standalone-preset.js'
+192.168.1.241|2025/10/13 23:51:16.690|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|1 candidate(s) found for the request path '/swagger/swagger-ui-bundle.js'
+192.168.1.241|2025/10/13 23:51:16.278|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request starting HTTP/2 GET https://localhost:7234/swagger/swagger-ui.css - - -
+192.168.1.241|2025/10/13 23:51:16.637|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request finished HTTP/2 GET https://localhost:7234/_vs/browserLink - 200 - text/javascript;+charset=UTF-8 355.3881ms
+192.168.1.241|2025/10/13 23:51:16.890|Debug|Microsoft.AspNetCore.Watch.BrowserRefresh.BrowserScriptMiddleware|Script injected: /_framework/aspnetcore-browser-refresh.js
+192.168.1.241|2025/10/13 23:51:16.978|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request finished HTTP/2 GET https://localhost:7234/swagger/index.html - 200 - text/html;charset=utf-8 1623.6558ms
+192.168.1.241|2025/10/13 23:51:17.066|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|Endpoint 'Fallback {*path:nonfile}' with route pattern '{*path:nonfile}' is not valid for the request path '/swagger/swagger-ui-standalone-preset.js'
+192.168.1.241|2025/10/13 23:51:17.158|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|Endpoint 'Fallback {*path:nonfile}' with route pattern '{*path:nonfile}' was rejected by constraint 'path':'Microsoft.AspNetCore.Routing.Constraints.NonFileNameRouteConstraint' with value 'swagger/swagger-ui-bundle.js' for the request path '/swagger/swagger-ui-bundle.js'
+192.168.1.241|2025/10/13 23:51:17.248|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|1 candidate(s) found for the request path '/swagger/swagger-ui.css'
+192.168.1.241|2025/10/13 23:51:17.422|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request finished HTTP/2 GET https://localhost:7234/_framework/aspnetcore-browser-refresh.js - 200 16555 application/javascript;+charset=utf-8 1132.0249ms
+192.168.1.241|2025/10/13 23:51:17.591|Debug|Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware|Request did not match any endpoints
+192.168.1.241|2025/10/13 23:51:17.683|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|Endpoint 'Fallback {*path:nonfile}' with route pattern '{*path:nonfile}' is not valid for the request path '/swagger/swagger-ui-bundle.js'
+192.168.1.241|2025/10/13 23:51:17.767|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|Endpoint 'Fallback {*path:nonfile}' with route pattern '{*path:nonfile}' was rejected by constraint 'path':'Microsoft.AspNetCore.Routing.Constraints.NonFileNameRouteConstraint' with value 'swagger/swagger-ui.css' for the request path '/swagger/swagger-ui.css'
+192.168.1.241|2025/10/13 23:51:17.934|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|The request path /swagger/swagger-ui-standalone-preset.js does not match an existing file
+192.168.1.241|2025/10/13 23:51:18.072|Debug|Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware|Request did not match any endpoints
+192.168.1.241|2025/10/13 23:51:18.254|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|Endpoint 'Fallback {*path:nonfile}' with route pattern '{*path:nonfile}' is not valid for the request path '/swagger/swagger-ui.css'
+192.168.1.241|2025/10/13 23:51:18.524|Info|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+192.168.1.241|2025/10/13 23:51:18.676|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|The request path /swagger/swagger-ui-bundle.js does not match an existing file
+192.168.1.241|2025/10/13 23:51:18.792|Debug|Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware|Request did not match any endpoints
+192.168.1.241|2025/10/13 23:51:18.898|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request finished HTTP/2 GET https://localhost:7234/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 2607.9371ms
+192.168.1.241|2025/10/13 23:51:19.040|Info|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+192.168.1.241|2025/10/13 23:51:19.126|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|The request path /swagger/swagger-ui.css does not match an existing file
+192.168.1.241|2025/10/13 23:51:19.304|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request finished HTTP/2 GET https://localhost:7234/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 3014.3525ms
+192.168.1.241|2025/10/13 23:51:19.393|Info|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+192.168.1.241|2025/10/13 23:51:19.564|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request finished HTTP/2 GET https://localhost:7234/swagger/swagger-ui.css - 200 152034 text/css 3274.6045ms
+192.168.1.241|2025/10/13 23:51:19.667|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request starting HTTP/2 GET https://localhost:7234/swagger/v1/swagger.json - - -
+192.168.1.241|2025/10/13 23:51:19.684|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request starting HTTP/2 GET https://localhost:7234/swagger/favicon-32x32.png - - -
+192.168.1.241|2025/10/13 23:51:19.781|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|1 candidate(s) found for the request path '/swagger/v1/swagger.json'
+192.168.1.241|2025/10/13 23:51:19.880|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|1 candidate(s) found for the request path '/swagger/favicon-32x32.png'
+192.168.1.241|2025/10/13 23:51:19.971|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|Endpoint 'Fallback {*path:nonfile}' with route pattern '{*path:nonfile}' was rejected by constraint 'path':'Microsoft.AspNetCore.Routing.Constraints.NonFileNameRouteConstraint' with value 'swagger/v1/swagger.json' for the request path '/swagger/v1/swagger.json'
+192.168.1.241|2025/10/13 23:51:20.061|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|Endpoint 'Fallback {*path:nonfile}' with route pattern '{*path:nonfile}' was rejected by constraint 'path':'Microsoft.AspNetCore.Routing.Constraints.NonFileNameRouteConstraint' with value 'swagger/favicon-32x32.png' for the request path '/swagger/favicon-32x32.png'
+192.168.1.241|2025/10/13 23:51:20.152|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|Endpoint 'Fallback {*path:nonfile}' with route pattern '{*path:nonfile}' is not valid for the request path '/swagger/v1/swagger.json'
+192.168.1.241|2025/10/13 23:51:20.239|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|Endpoint 'Fallback {*path:nonfile}' with route pattern '{*path:nonfile}' is not valid for the request path '/swagger/favicon-32x32.png'
+192.168.1.241|2025/10/13 23:51:20.327|Debug|Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware|Request did not match any endpoints
+192.168.1.241|2025/10/13 23:51:20.416|Debug|Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware|Request did not match any endpoints
+192.168.1.241|2025/10/13 23:51:20.513|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|The request path /swagger/v1/swagger.json does not match an existing file
+192.168.1.241|2025/10/13 23:51:20.617|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|The request path /swagger/favicon-32x32.png does not match an existing file
+192.168.1.241|2025/10/13 23:51:20.810|Info|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+192.168.1.241|2025/10/13 23:51:20.810|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request finished HTTP/2 GET https://localhost:7234/swagger/v1/swagger.json - 200 - application/json;charset=utf-8 1151.9202ms
+192.168.1.241|2025/10/13 23:51:20.914|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request finished HTTP/2 GET https://localhost:7234/swagger/favicon-32x32.png - 200 628 image/png 1229.3939ms
+192.168.1.241|2025/10/13 23:51:53.198|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNGAJ8V6D5KF" accepted.
+192.168.1.241|2025/10/13 23:51:53.280|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNGAJ8V6D5KF" started.
+192.168.1.241|2025/10/13 23:51:53.361|Debug|Microsoft.AspNetCore.Server.Kestrel.Https.Internal.HttpsConnectionMiddleware|Connection 0HNGAJ8V6D5KF established using the following protocol: Tls13
+192.168.1.241|2025/10/13 23:51:53.440|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request starting HTTP/2 OPTIONS https://localhost:7234/api/accounts/login - - -
+192.168.1.241|2025/10/13 23:51:53.521|Debug|Microsoft.AspNetCore.Routing.Matching.DfaMatcher|1 candidate(s) found for the request path '/api/accounts/login'
+192.168.1.241|2025/10/13 23:51:53.603|Debug|Microsoft.AspNetCore.Routing.EndpointRoutingMiddleware|Request matched endpoint '405 HTTP Method Not Supported'
+192.168.1.241|2025/10/13 23:51:53.682|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|Static files was skipped as the request already matched an endpoint.
+192.168.1.241|2025/10/13 23:51:53.758|Debug|Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware|Static files was skipped as the request already matched an endpoint.
+192.168.1.241|2025/10/13 23:51:53.844|Debug|Microsoft.AspNetCore.Cors.Infrastructure.CorsService|The request has an origin header: 'https://127.0.0.1:1347'.
+192.168.1.241|2025/10/13 23:51:53.923|Info|Microsoft.AspNetCore.Cors.Infrastructure.CorsService|CORS policy execution failed.
+192.168.1.241|2025/10/13 23:51:54.008|Info|Microsoft.AspNetCore.Cors.Infrastructure.CorsService|Request origin https://127.0.0.1:1347 does not have permission to access the resource.
+192.168.1.241|2025/10/13 23:51:54.087|Info|Microsoft.AspNetCore.Hosting.Diagnostics|Request finished HTTP/2 OPTIONS https://localhost:7234/api/accounts/login - 204 - - 645.3724ms
+192.168.1.241|2025/10/13 23:52:24.253|Debug|Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets|Connection id "0HNGAJ8V6D5KE" received FIN.
+192.168.1.241|2025/10/13 23:52:24.339|Debug|Microsoft.AspNetCore.Server.Kestrel.Http2|Connection id "0HNGAJ8V6D5KE" is closed. The last processed stream ID was 0.
+192.168.1.241|2025/10/13 23:52:24.339|Debug|Microsoft.AspNetCore.Server.Kestrel.Http2|The connection queue processing loop for 0HNGAJ8V6D5KE completed.
+192.168.1.241|2025/10/13 23:52:24.428|Debug|Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets|Connection id "0HNGAJ8V6D5KE" sending FIN because: "The Socket transport's send loop completed gracefully."
+192.168.1.241|2025/10/13 23:52:24.609|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNGAJ8V6D5KE" stopped.
+192.168.1.241|2025/10/13 23:59:34.992|Debug|Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets|Connection id "0HNGAJ8V6D5KD" received FIN.
+192.168.1.241|2025/10/13 23:59:34.992|Debug|Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets|Connection id "0HNGAJ8V6D5KF" received FIN.
+192.168.1.241|2025/10/13 23:59:35.137|Debug|Microsoft.AspNetCore.Server.Kestrel.Http2|The connection queue processing loop for 0HNGAJ8V6D5KD completed.
+192.168.1.241|2025/10/13 23:59:35.137|Debug|Microsoft.AspNetCore.Server.Kestrel.Http2|Connection id "0HNGAJ8V6D5KD" is closed. The last processed stream ID was 17.
+192.168.1.241|2025/10/13 23:59:35.322|Debug|Microsoft.AspNetCore.Server.Kestrel.Http2|Connection id "0HNGAJ8V6D5KF" is closed. The last processed stream ID was 1.
+192.168.1.241|2025/10/13 23:59:35.322|Debug|Microsoft.AspNetCore.Server.Kestrel.Http2|The connection queue processing loop for 0HNGAJ8V6D5KF completed.
+192.168.1.241|2025/10/13 23:59:35.588|Debug|Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets|Connection id "0HNGAJ8V6D5KD" sending FIN because: "The Socket transport's send loop completed gracefully."
+192.168.1.241|2025/10/13 23:59:35.708|Debug|Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets|Connection id "0HNGAJ8V6D5KF" sending FIN because: "The Socket transport's send loop completed gracefully."
+192.168.1.241|2025/10/13 23:59:36.012|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNGAJ8V6D5KD" stopped.
+192.168.1.241|2025/10/13 23:59:36.171|Debug|Microsoft.AspNetCore.Server.Kestrel.Connections|Connection id "0HNGAJ8V6D5KF" stopped.

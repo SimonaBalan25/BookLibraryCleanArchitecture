@@ -1,0 +1,10 @@
+.container-edit {
+  width:500px;
+  height:500px;
+  display: block;
+}
+
+.mat-mdc-form-field {
+  width: 90%;
+  margin-left: 5%;
+}

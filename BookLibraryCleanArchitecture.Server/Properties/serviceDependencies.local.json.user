@@ -1,0 +1,29 @@
+{
+  "dependencies": {
+    "redis1": {
+      "restored": true,
+      "restoreTime": "2025-07-06T22:35:52.1632134Z"
+    },
+    "secrets1": {
+      "restored": true,
+      "restoreTime": "2025-07-06T22:34:02.8919192Z"
+    }
+  },
+  "parameters": {
+    "redis1.resourceGroupName": {
+      "Name": "redis1.resourceGroupName",
+      "Type": "resourceGroup",
+      "Value": "Default"
+    },
+    "redis1.serviceConnectorResourceGroupName": {
+      "Name": "redis1.serviceConnectorResourceGroupName",
+      "Type": "resourceGroup",
+      "Value": "Default"
+    },
+    "redis1.subscriptionId": {
+      "Name": "redis1.subscriptionId",
+      "Type": "subscription",
+      "Value": "64aa6c4f-34ec-444d-ade9-9c4713b87153"
+    }
+  }
+}

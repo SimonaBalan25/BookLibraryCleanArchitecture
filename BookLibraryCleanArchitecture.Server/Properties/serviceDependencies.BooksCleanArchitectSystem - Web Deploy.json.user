@@ -1,0 +1,40 @@
+{
+  "dependencies": {
+    "apis1": {
+      "restored": true,
+      "restoreTime": "2025-06-21T21:16:13.644504Z"
+    }
+  },
+  "parameters": {
+    "BooksCleanArchitectSystem.subscriptionId": {
+      "Name": "BooksCleanArchitectSystem.subscriptionId",
+      "Type": "subscription",
+      "Value": "64aa6c4f-34ec-444d-ade9-9c4713b87153"
+    },
+    "BooksCleanArchitectSystem.resourceGroupLocation": {
+      "Name": "BooksCleanArchitectSystem.resourceGroupLocation",
+      "Type": null,
+      "Value": "westeurope"
+    },
+    "apis1.resourceGroupName": {
+      "Name": "apis1.resourceGroupName",
+      "Type": "resourceGroup",
+      "Value": "Default"
+    },
+    "apis1.subscriptionId": {
+      "Name": "apis1.subscriptionId",
+      "Type": "subscription",
+      "Value": "64aa6c4f-34ec-444d-ade9-9c4713b87153"
+    },
+    "BooksCleanArchitectSystem.resourceName": {
+      "Name": "BooksCleanArchitectSystem.resourceName",
+      "Type": null,
+      "Value": "BooksCleanArchitectSystem"
+    },
+    "BooksCleanArchitectSystem.resourceGroupName": {
+      "Name": "BooksCleanArchitectSystem.resourceGroupName",
+      "Type": "resourceGroup",
+      "Value": "Default"
+    }
+  }
+}
